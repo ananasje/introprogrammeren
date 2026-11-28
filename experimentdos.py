@@ -9,7 +9,7 @@ def count_words_with_digits(s: str) -> int:
     >>> count_words_with_digits("   ")
     0
     """
-    for teken in 
+    for teken in s:
     
     
     
