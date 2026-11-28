@@ -15,3 +15,4 @@ def count_short_words(s: str) -> int:
         if teken != " ":
             teller += 1
         else:
+            
