@@ -16,7 +16,7 @@ def count_short_words(s: str) -> int:
         if teken != " ":
             teller += 1
         else:
-            if teller =< 3:
+            if teller < 3:
                     kleinewoordteller += 1
             teller = 0
         
