@@ -9,5 +9,6 @@ def count_uppercase_groups(s: str) -> int:
     >>> count_uppercase_groups("")
     0
     """
-    for teken in s 
+    for teken in s:
+        
     
