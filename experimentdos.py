@@ -21,7 +21,7 @@ def count_words_with_digits(s: str) -> int:
                 
             numberteller = 0
             
-    if numberteller  1 and numberteller != 0:
+    if numberteller > 0 and numberteller != 0:
         hoofdteller += 1
     
     return hoofdteller
