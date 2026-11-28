@@ -9,8 +9,7 @@ def normalize_spaces(s: str) -> str:
     >>> normalize_spaces("    ")
     ''
     """ 
-    spatie = " "
-    spatieteller = 0
+    
     eenspatie = False
     nieuwestr = ""
     for teken in s:
