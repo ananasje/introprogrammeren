@@ -14,7 +14,7 @@ def normalize_spaces(s: str) -> str:
     eenspatie = False
     nieuwestr = ""
     for teken in s:
-        if teken == " " and 
+        if teken == " " and eenspatie == False:
             eenspatie = True
             nieuwestr += teken
         if teken != " ":
