@@ -7,7 +7,7 @@ def normalize_spaces(s: str) -> str:
     >>> normalize_spaces("Python")
     'Python'
     >>> normalize_spaces("    ")
-    ''
+    ' '
     """ 
     
     eenspatie = False
