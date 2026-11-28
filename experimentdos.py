@@ -8,6 +8,6 @@ def normalize_spaces(s: str) -> str:
     'Python'
     >>> normalize_spaces("    ")
     ''
-    """
+    """ 
     
     
