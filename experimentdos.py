@@ -14,4 +14,4 @@ def count_short_words(s: str) -> int:
     for teken in s:
         if teken != " ":
             teller += 1
-            
+        else:
