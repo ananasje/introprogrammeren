@@ -1,29 +1,6 @@
-def count_words_with_digits(s: str) -> int:
+def count_uppercase_groups(s: str) -> int:
     """
-    >>> count_words_with_digits("kat1 hond2 boom")
-    2
-    >>> count_words_with_digits("abc123 test")
-    1
-    >>> count_words_with_digits("  a1  b22   c  ")
-    2
-    >>> count_words_with_digits("   ")
-    0
+    Schrijf vier doctests.
     """
-    numberteller = 0
-    hoofdteller = 0
-    for teken in s:
-        if teken != " ":
-            if teken.isdigit():
-                numberteller += 1 
-        else:
-            if numberteller > 0:
-                hoofdteller += 1  
-            numberteller = 0
-            
-    if numberteller > 0:
-        hoofdteller += 1
-    
-    return hoofdteller
-    
     
     
