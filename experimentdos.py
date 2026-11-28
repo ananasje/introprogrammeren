@@ -9,7 +9,5 @@ def normalize_spaces(s: str) -> str:
     >>> normalize_spaces("    ")
     ''
     """
-    spspsp
-    
     
     
