@@ -12,5 +12,5 @@ def count_uppercase_groups(s: str) -> int:
     
     ingroupword = False
     for teken in s:
-        if teken.isa
+        if teken.isupper 
     
