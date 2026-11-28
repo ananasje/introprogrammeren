@@ -15,7 +15,7 @@ def count_words_with_digits(s: str) -> int:
         if teken != " ":
             if teken.isdigit():
                 nummerteller += 1 
-            
+                
     
     
     
