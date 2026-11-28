@@ -6,8 +6,8 @@ def count_uppercase_groups(s: str) -> int:
     2
     >>> count_uppercase_groups("HELLO")
     1
->>> count_uppercase_groups("")
-0
+    >>> count_uppercase_groups("")
+    0
     """
     
     
