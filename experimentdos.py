@@ -9,7 +9,7 @@ def count_uppercase_groups(s: str) -> int:
     >>> count_uppercase_groups("")
     0
     """
-    
+    true 
     for teken in s:
         
     
