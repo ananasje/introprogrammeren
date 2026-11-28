@@ -28,3 +28,4 @@ def count_short_words(s: str) -> int:
         kleinewoordteller += 1
         
     return kleinewoordteller
+    
