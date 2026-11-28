@@ -15,7 +15,7 @@ def normalize_spaces(s: str) -> str:
     for teken in s:
         if teken in spatie:
             spatieteller += 1
-            ni
+            nieuwestr += 
             
     
     
