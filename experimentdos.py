@@ -14,9 +14,9 @@ def count_words_with_digits(s: str) -> int:
     for teken in s:
         if teken != " ":
             if teken.isdigit():
-                nummerteller += 1 
+                numberteller += 1 
         else:
-            if nummerteller <= 1:
+            if numbgerteller <= 1:
                 hoofdteller += 1
     
     return hoofdteller
