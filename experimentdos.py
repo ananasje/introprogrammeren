@@ -19,3 +19,5 @@ def count_short_words(s: str) -> int:
             if teller =< 3:
                     kleinewoordteller += 1
             teller = 0
+        
+        
