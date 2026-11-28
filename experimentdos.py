@@ -10,7 +10,7 @@ def count_uppercase_groups(s: str) -> int:
     0
     """
     
-    inwoord = ""
+    inwoord = 
     for teken in s:
         
     
