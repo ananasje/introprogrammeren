@@ -9,6 +9,6 @@ def count_short_words(s: str) -> int:
     >>> count_short_words("")
     0
     """
-            
+    
     
     
