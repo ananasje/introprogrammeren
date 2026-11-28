@@ -11,7 +11,7 @@ def count_short_words(s: str) -> int:
     """
     teller = 0
     kortstewoord = 0
-    kleinewoordteller
+    kleinewoordteller = 0
     for teken in s:
         if teken != " ":
             teller += 1
