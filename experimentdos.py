@@ -9,6 +9,8 @@ def normalize_spaces(s: str) -> str:
     >>> normalize_spaces("    ")
     ''
     """ 
-    
+    spatie 
+    for teken in s:
+        if teken in spatie
     
     
