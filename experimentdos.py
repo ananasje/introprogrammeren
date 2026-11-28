@@ -11,7 +11,7 @@ def count_words_with_digits(s: str) -> int:
     """
     for teken in s:
         if teken != " ":
-            if 
+            if teken.isdigit()
     
     
     
