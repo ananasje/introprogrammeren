@@ -7,7 +7,7 @@ def count_short_words(s: str) -> int:
     >>> count_short_words("  een  kat   en hond  ")
     3
     >>> count_short_words("")
-     0
+      0
     """
             
     
