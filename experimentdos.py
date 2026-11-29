@@ -18,4 +18,4 @@ def replace_negatives(nums: list[int]) -> list[int]:
             newlist += 0
         else:
             newlist += teken
-    return ne
+    return newlist
