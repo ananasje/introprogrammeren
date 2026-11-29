@@ -11,5 +11,5 @@ def count_same_neighbors(s: str) -> int:
     0
     """
     
-    for teken in range ()
+    for teken in range (len)
     
