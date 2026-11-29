@@ -10,7 +10,7 @@ def count_same_neighbors(s: str) -> int:
     >>> count_same_neighbors("")
     0
     """
-    
+    teller = 0
     for i in range(1,(len(s))):
         if s[i] == s[i - 1]:
             
