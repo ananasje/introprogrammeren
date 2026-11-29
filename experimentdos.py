@@ -13,7 +13,7 @@ def remove_consecutive_duplicates(s: str) -> str:
     
     for i in range(len(s)):
         
-        if s[i] != s[i - 1]:
+        if i == 0 or s[i] != s[i - 1]:
             nieuwestr += s[i]
     
     return nieuwestr
