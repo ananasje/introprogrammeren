@@ -10,3 +10,5 @@ def count_same_neighbors(s: str) -> int:
     0
     """
     
+    
+    
