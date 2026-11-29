@@ -13,7 +13,7 @@ def running_totals(nums: list[int]) -> list[int]:
     totaal = 0
     for i in range (len(nums)):
         if i != 0:
-            totaal = (nums[i] + nums[i-1])
+            totaal += (nums[i] + nums[i-1])
             newlst.append(totaal)
         else:
             newlst.append(nums[i])
