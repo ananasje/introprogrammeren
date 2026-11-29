@@ -18,7 +18,7 @@ def count_uppercase_groups(s: str) -> int:
         if teken.isupper():
             if ingroupword == False:
                 teller += 1
-            ingroupword = True
+                ingroupword = True
             
         else:
             ingroupword = False
