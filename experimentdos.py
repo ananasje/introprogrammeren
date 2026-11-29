@@ -13,5 +13,7 @@ def count_same_neighbors(s: str) -> int:
     teller = 0
     for i in range(1,(len(s))):
         if s[i] == s[i - 1]:
-            
+            teller += 1
+    
+    telle
     
