@@ -9,4 +9,5 @@ def count_words_ending_in_digit(s: str) -> int:
     >>> count_words_ending_in_digit("")
     0
     """
-    for i in range(1,(len(s)))
+    for i in range(1,(len(s)));
+    if i 
