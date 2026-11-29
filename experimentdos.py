@@ -10,4 +10,4 @@ def remove_consecutive_duplicates(s: str) -> str:
     ''
     """
     for i in range(1,(len(s))):
-        if i 
+        if s[i]
