@@ -1,5 +1,12 @@
 def count_same_neighbors(s: str) -> int:
     """
-    Schrijf vier doctests.
+    >>> count_same_neighbors("aabbc")
+    2
+    >>> count_same_neighbors("aaaa")
+    3
+    >>> count_same_neighbors("abc")
+    0
+    >>> count_same_neighbors("")
+    0
     """
     
