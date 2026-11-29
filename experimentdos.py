@@ -15,6 +15,6 @@ def count_words_ending_in_digit(s: str) -> int:
             if s[i - 1].isdigit():
                 teller += 1
     if s != "":
-        if s[len(s) - 1]
+        if s[len(s) - 1].isdigit()
         
     return teller
