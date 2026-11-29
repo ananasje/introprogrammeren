@@ -1,4 +1,5 @@
 def count_same_neighbors(s: str) -> int:
+    
     """
     >>> count_same_neighbors("aabbc")
     2
