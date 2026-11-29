@@ -14,4 +14,5 @@ def replace_negatives(nums: list[int]) -> list[int]:
     """
     newlist = []
     for teken in s:
-        if teken 
+        if teken < 0:
+            
