@@ -15,5 +15,5 @@ def count_same_neighbors(s: str) -> int:
         if s[i] == s[i - 1]:
             teller += 1
     
-    telle
+    return teller
     
