@@ -10,6 +10,6 @@ def running_totals(nums: list[int]) -> list[int]:
     []
     """
     newlst = []
-    for i in range(len(s)):
+    for i in range(len(nums)):
         if i != 0:
-            newlst.append()
+            newlst.append(nums[i])
