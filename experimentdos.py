@@ -9,5 +9,6 @@ def remove_consecutive_duplicates(s: str) -> str:
     >>> remove_consecutive_duplicates("")
     ''
     """
+    
     for i in range(1,(len(s))):
         if s[i]
