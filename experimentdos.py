@@ -9,4 +9,5 @@ def running_totals(nums: list[int]) -> list[int]:
     >>> running_totals([])
     []
     """
-    for i in range(len(s))
+    for i in range(len(s)):
+        
