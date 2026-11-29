@@ -9,3 +9,4 @@ def remove_consecutive_duplicates(s: str) -> str:
     >>> remove_consecutive_duplicates("")
     ''
     """
+    
