@@ -1,11 +1,11 @@
 def remove_consecutive_duplicates(s: str) -> str:
     """
     >>> remove_consecutive_duplicates("aaabbcccc")
-'abc'
->>> remove_consecutive_duplicates("aabbbaa")
-'aba'
->>> remove_consecutive_duplicates("Python")
-'Python'
->>> remove_consecutive_duplicates("")
+    'abc'
+    >>> remove_consecutive_duplicates("aabbbaa")
+    'aba'
+    >>> remove_consecutive_duplicates("Python")
+    'Python'
+    >>> remove_consecutive_duplicates("")
 ''
     """
