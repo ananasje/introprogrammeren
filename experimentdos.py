@@ -11,4 +11,4 @@ def running_totals(nums: list[int]) -> list[int]:
     """
     newlst = []
     for i in range(len(s)):
-        
+        if i 
