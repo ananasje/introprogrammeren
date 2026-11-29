@@ -13,3 +13,4 @@ def replace_negatives(nums: list[int]) -> list[int]:
     []
     """
     newlist = []
+    for i in
