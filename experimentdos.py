@@ -16,4 +16,4 @@ def running_totals(nums: list[int]) -> list[int]:
         else:
             newlst.append(nums[i])
     
-    return
+    return newlst
