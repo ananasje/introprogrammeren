@@ -4,7 +4,7 @@ def replace_negatives(nums: list[int]) -> list[int]:
     [3, 0, 5, 0, 0]
 
     >>> replace_negatives([-1, -4, -9])
-[0, 0, 0]
+    [0, 0, 0]
 
 >>> replace_negatives([1, 2, 3])
 [1, 2, 3]
