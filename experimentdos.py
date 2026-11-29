@@ -10,7 +10,9 @@ def remove_consecutive_duplicates(s: str) -> str:
     ''
     """
     nieuwestr = ""
-    tussenstr = ""
+    
     for i in range(1,(len(s))):
         if s[i] != s[i - 1]:
             nieuwestr += s[i]
+    
+    return nieuwestr
