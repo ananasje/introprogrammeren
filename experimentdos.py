@@ -11,6 +11,6 @@ def count_same_neighbors(s: str) -> int:
     0
     """
     
-    for i in range(1,len(s)):
+    for i in range(1,(len(s)):
         if s[i] == s[i - 1]
     
