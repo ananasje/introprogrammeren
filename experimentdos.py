@@ -12,4 +12,4 @@ def running_totals(nums: list[int]) -> list[int]:
     newlst = []
     for i in range(1, (len(nums))):
         if i != 0:
-            newlst.append(nums[i])
+            newlst.append(nums[i] )
