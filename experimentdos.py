@@ -8,4 +8,4 @@ def count_equal_pairs(nums: list[int]) -> int:
     for i in range(len(nums)):
         i = 0
         j = i + 1
-        if s[i]
+        if s[i] =
