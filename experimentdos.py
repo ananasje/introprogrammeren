@@ -9,7 +9,7 @@ def first_peak(nums: list[int]) -> int:
     >>> first_peak([])
     -1
     """
-    for i in range(len(s)):
+    for i in range(1,len(s)):
         if 
           
     
