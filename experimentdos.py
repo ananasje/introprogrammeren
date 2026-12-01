@@ -15,7 +15,7 @@ def count_long_words(sentence: str, limit: int) -> int:
         if teken != " ":
             teller += 1
         else:
-            if teller > 3:
+            if teller > limit:
                 hoofdteller += 1:
             teller = 0
           
