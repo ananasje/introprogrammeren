@@ -10,6 +10,7 @@ def count_high_totals(nums: list[int], limit: int) -> int:
     0
     """
     teller = 0
+    som = 0
     for num in nums:
         if num > limit:
             teller += 1
