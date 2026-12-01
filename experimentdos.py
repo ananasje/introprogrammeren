@@ -12,4 +12,5 @@ def steps_to_one(n: int) -> int:
     teller = 0
     while n > 1:
         if n % 2:
+            teller += 1
             n % 2
