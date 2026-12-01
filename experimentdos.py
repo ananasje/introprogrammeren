@@ -16,3 +16,5 @@ def count_long_words(sentence: str, limit: int) -> int:
             teller += 1
         else:
             if teller 
+            
+            teller = 0
