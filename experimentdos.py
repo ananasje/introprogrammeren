@@ -16,7 +16,7 @@ def count_long_words(sentence: str, limit: int) -> int:
             teller += 1
         else:
             if teller > limit:
-                hoofdteller += 1:
+                hoofdteller += 1
             teller = 0
         
         if teller > limit:
