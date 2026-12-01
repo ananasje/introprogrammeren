@@ -12,4 +12,4 @@ def steps_to_one(n: int) -> int:
     
     while i > 1:
         if i % 2:
-            n
+            n % 2
