@@ -18,3 +18,4 @@ def steps_to_one(n: int) -> int:
         else:
             teller += 1
             n = n - 1
+    return teller
