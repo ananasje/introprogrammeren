@@ -14,6 +14,6 @@ def first_peak(nums: list[int]) -> int:
         if nums[i] > nums[i + 1] and nums[i] > nums[i - 1]:
             return i
             
-        else:
+    else:
             return -1
     
