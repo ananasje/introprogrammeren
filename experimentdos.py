@@ -10,7 +10,7 @@ def first_peak(nums: list[int]) -> int:
     -1
     """
     
-    for i in range(1,len(s)):
+    for i in range(1,len(nums)):
         if s[i] > s[i + 1] and s[i] > s[i - 1]:
             return i
           
