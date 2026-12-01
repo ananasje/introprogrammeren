@@ -9,4 +9,4 @@ def count_high_totals(nums: list[int], limit: int) -> int:
     >>> count_high_totals([], 5)
     0
     """
-    
+    newlist =[]
