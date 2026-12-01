@@ -1,4 +1,5 @@
 def count_equal_pairs(nums: list[int]) -> int:
     """
-    Schrijf zelf vier doctests.
+    >>> count_equal_pairs([1, 1, 2, 2])
+2
     """
