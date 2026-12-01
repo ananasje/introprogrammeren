@@ -14,6 +14,6 @@ def steps_to_one(n: int) -> int:
     while n > 1:
         if n % 2 == 0:
             teller += 1
-            n / 2
+            uitkomst n / 2
         else:
             n - 1
