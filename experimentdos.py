@@ -6,4 +6,6 @@ def count_equal_pairs(nums: list[int]) -> int:
     teller = 0
     
     for i in range(len(nums)):
+        i = 0
+        j = i 
         if i
