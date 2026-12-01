@@ -4,4 +4,5 @@ def count_equal_pairs(nums: list[int]) -> int:
     2
     """
     teller = 0
+    
     for num in nums
