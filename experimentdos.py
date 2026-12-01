@@ -11,4 +11,4 @@ def count_target_pairs(nums: list[int], target: int) -> int:
     """
     teller = 0
     
-    for i
+    for i in range (len(nums))
