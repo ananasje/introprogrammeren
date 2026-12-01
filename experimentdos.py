@@ -9,3 +9,5 @@ def count_long_words(sentence: str, limit: int) -> int:
     >>> count_long_words("", 2)
     0
     """
+    teller =0
+    
