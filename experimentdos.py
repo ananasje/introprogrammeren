@@ -1,7 +1,13 @@
-def count_equal_pairs(nums: list[int]) -> int:
+def count_target_pairs(nums: list[int], target: int) -> int:
     """
-    >>> count_equal_pairs([1, 1, 2, 2])
+    >>> count_target_pairs([1, 2, 3, 4], 5)
     2
+    >>> count_target_pairs([2, 2, 2], 4)
+    3
+    >>> count_target_pairs([1, 2, 3], 10)
+    0
+    >>> count_target_pairs([], 5)
+    0
     """
     teller = 0
     
