@@ -1,27 +1,14 @@
-def count_long_words(sentence: str, limit: int) -> int:
+def first_peak(nums: list[int]) -> int:
     """
-    >>> count_long_words("ik ben vandaag thuis", 3)
+    >>> first_peak([1, 5, 2, 7, 3])
+    1
+    >>> first_peak([1, 2, 3, 4])
+    -1
+    >>> first_peak([5, 2, 5, 1])
     2
-    >>> count_long_words("een mooie dag", 3)
-    1
-    >>> count_long_words("  zon  maan ", 3)
-    1
-    >>> count_long_words("", 2)
-    0
+    >>> first_peak([])
+    -1
     """
-    teller = 0
-    hoofdteller = 0
-    for teken in sentence:
-        if teken != " ":
-            teller += 1
-        else:
-            if teller > limit:
-                hoofdteller += 1
-            teller = 0
-        
-    if teller > limit:
-        hoofdteller += 1
-            
-    return hoofdteller  
+    
           
     
