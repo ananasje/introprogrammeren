@@ -11,5 +11,5 @@ def steps_to_one(n: int) -> int:
     """
     
     while n > 1:
-        if i % 2:
+        if n % 2:
             n % 2
