@@ -1,18 +1,13 @@
-def first_peak(nums: list[int]) -> int:
+def steps_to_one(n: int) -> int:
     """
-    >>> first_peak([1, 5, 2, 7, 3])
-    1
-    >>> first_peak([1, 2, 3, 4])
-    -1
-    >>> first_peak([5, 2, 5, 1])
-    2
-    >>> first_peak([])
-    -1
+    >>> steps_to_one(10)
+    4
+    >>> steps_to_one(8)
+    3
+    >>> steps_to_one(7)
+    4
+    >>> steps_to_one(1)
+    0
     """
     
-    for i in range(1,(len(nums)-1)):
-        if nums[i] > nums[i + 1] and nums[i] > nums[i - 1]:
-            return i
-    
-    return -1
     
