@@ -12,4 +12,5 @@ def count_high_totals(nums: list[int], limit: int) -> int:
     newlist = []
     for num in nums:
         if num > limit:
-            newlist.append()
+            newlist.append(num)
+    return newlist
