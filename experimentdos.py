@@ -13,4 +13,7 @@ def count_target_pairs(nums: list[int], target: int) -> int:
     
     for i in range(len(nums)):
         for j in range(i,(len(nums)):
-            if i + j 
+            if nums[i] + nums[j]:
+                teller += 1
+                
+    return teller
