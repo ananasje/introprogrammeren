@@ -14,4 +14,5 @@ def steps_to_one(n: int) -> int:
         if n % 2 == 0:
             teller += 1
             n / 2
-        else 
+        else:
+            n - 1
