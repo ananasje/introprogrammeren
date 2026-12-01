@@ -4,8 +4,8 @@ def count_high_totals(nums: list[int], limit: int) -> int:
     2
     >>> count_high_totals([-1, 5, -2], 2)
     1
->>> count_high_totals([1, 1, 1], 1)
-2
+    >>> count_high_totals([1, 1, 1], 1)
+    2
 >>> count_high_totals([], 5)
 0
     """
