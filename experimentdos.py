@@ -14,4 +14,4 @@ def count_high_totals(nums: list[int], limit: int) -> int:
         if num > limit:
             
             
-    return newlist
+    return teller
