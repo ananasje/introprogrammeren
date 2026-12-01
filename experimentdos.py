@@ -11,4 +11,8 @@ def count_long_words(sentence: str, limit: int) -> int:
     """
     teller = 0
     hoofdteller = 0
-    for teken in 
+    for teken in sentence:
+        if teken != " ":
+            teller += 1
+        else:
+            
