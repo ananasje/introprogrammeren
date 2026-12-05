@@ -11,4 +11,5 @@ def count_shared_letters(first: str, second: str) -> int:
     """
     
     teller = 0
-    for i in first
+    for i in first:
+        
