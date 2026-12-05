@@ -16,4 +16,4 @@ def days_to_goal(start: int, daily: int, goal: int) -> int:
         start += daily
         teller += 1
         
-    return start
+    return teller
