@@ -13,7 +13,7 @@ def count_shared_letters(first: str, second: str) -> int:
     teller = 0
     for i in first:
         for j in second:
-            if first[i] == first[j]:
+            if i == j:
                 teller += 1
     
     return teller
