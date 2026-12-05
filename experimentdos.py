@@ -11,6 +11,7 @@ def days_to_goal(start: int, daily: int, goal: int) -> int:
     """
     
     teller = 0
+    
     while start < goal:
         start += daily
         
