@@ -12,4 +12,5 @@ def vowely_words(words: list[str]) -> list[str]:
     newlist = []
     for word in words:
         for teken in word:
-            if teken in word
+            if teken in word:
+                
