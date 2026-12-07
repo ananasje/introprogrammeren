@@ -1,20 +1,11 @@
-def count_shared_letters(first: str, second: str) -> int:
+def select_double_letters(words: list[str]) -> list[str]:
     """
-    >>> count_shared_letters("aba", "aa")
-    4
-    >>> count_shared_letters("ab", "ba")
-    2
-    >>> count_shared_letters("abc", "xyz")
-    0
-    >>> count_shared_letters("", "hello")
-    0
+    >>> select_double_letters(["appel", "kat", "boom", "vis"])
+    ['appel', 'boom']
+    >>> select_double_letters(["aa", "abc", "missie"])
+    ['aa', 'missie']
+    >>> select_double_letters(["fiets", "stoel"])
+    []
+    >>> select_double_letters([])
+    []
     """
-    
-    teller = 0
-    for i in first:
-        for j in second:
-            if i == j:
-                teller += 1
-    
-    return teller
-    
