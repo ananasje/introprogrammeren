@@ -1,18 +1,12 @@
-def has_duplicate(nums: list[int]) -> bool:
+def even_running_totals(nums: list[int]) -> list[int]:
     """
-    >>> has_duplicate([3, 7, 2, 7])
-    True
-    >>> has_duplicate([1, 2, 3, 4])
-    False
-    >>> has_duplicate([5, 5])
-    True
-    >>> has_duplicate([])
-    False
+    >>> even_running_totals([2, 3, -1, 4])
+    [2, 4, 8]
+    >>> even_running_totals([1, 1, 1])
+    [2]
+    >>> even_running_totals([-2, 5])
+    [-2]
+    >>> even_running_totals([])
+    []
     """
     
-    for i in range (len(nums)):
-        for j in range (i + 1, len(nums)):
-            if nums[i] == nums[j]:
-                return True
-    
-    return False
