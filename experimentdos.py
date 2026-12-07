@@ -1,18 +1,11 @@
-def digit_sum(n: int) -> int:
+def first_drop(nums: list[int]) -> int:
     """
-    >>> digit_sum(507)
-    12
-    >>> digit_sum(1234)
-    10
-    >>> digit_sum(9)
-    9
-    >>> digit_sum(0)
-    0
+    >>> first_drop([3, 7, 5, 9])
+    2
+    >>> first_drop([1, 2, 3, 4])
+    -1
+    >>> first_drop([5, 5, 4])
+    2
+    >>> first_drop([])
+    -1
     """
-    
-    totaal = 0
-    while n > 0:
-        totaal += n % 10
-        n = n // 10
-        
-    return totaal
