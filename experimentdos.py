@@ -19,3 +19,5 @@ def vowely_words(words: list[str]) -> list[str]:
         
         if teller >= 2:
             newlist.append(word)
+    
+    return newlist
