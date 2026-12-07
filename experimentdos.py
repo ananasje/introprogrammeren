@@ -12,7 +12,7 @@ def first_drop(nums: list[int]) -> int:
     i = 0
     
     while i:
-        if nums[i] < nums[i + 1]:
+        if nums< nums[i + 1]:
             return i 
                 
         i += 1
