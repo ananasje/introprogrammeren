@@ -9,14 +9,14 @@ def even_running_totals(nums: list[int]) -> list[int]:
     >>> even_running_totals([])
     []
     """
-    
-    newlist = []
-    teller = 0
+   teller = 0
     hoogsteteller = 0
     for i in range(1,(len(nums))):
         if nums[i] % 2 == 0:
             newlist.append(nums[i])
             teller += 1
         else:
-            if teller > hoogsteteller:
+            if teller > hoogsteteller:  
+    newlist = []
+   
                 
