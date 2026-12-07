@@ -15,4 +15,4 @@ def has_duplicate(nums: list[int]) -> bool:
     j = i +1
     for i in nums:
         for j in (i, len(nums)):
-            if i 
+            if i == j
