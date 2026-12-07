@@ -12,4 +12,7 @@ def first_repeat(nums: list[int]) -> int:
     i = 0
     while i < len(nums):
         if nums[i] == nums [i + 1]:
-            
+            return i
+        
+        
+    return -1
