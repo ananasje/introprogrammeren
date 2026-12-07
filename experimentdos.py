@@ -11,6 +11,7 @@ def even_running_totals(nums: list[int]) -> list[int]:
     """
     
     newlist = []
-    
+    if totaal % 2 == 0:
+        newlist.append(totaal)
     
                 
