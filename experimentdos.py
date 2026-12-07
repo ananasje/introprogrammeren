@@ -19,3 +19,5 @@ def has_duplicate(nums: list[int]) -> bool:
     
     if teller != 0:
         return True
+    else:
+        return False
