@@ -17,6 +17,6 @@ def first_drop(nums: list[int]) -> int:
                 
         i += 1
             
-        else:
+    else:
             return -1
         
