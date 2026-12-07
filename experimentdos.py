@@ -1,23 +1,12 @@
-def select_double_letters(words: list[str]) -> list[str]:
+def vowely_words(words: list[str]) -> list[str]:
     """
-    >>> select_double_letters(["appel", "kat", "boom", "vis"])
-    ['appel', 'boom']
-    >>> select_double_letters(["aa", "abc", "missie"])
-    ['aa', 'missie']
-    >>> select_double_letters(["fiets", "stoel"])
+    >>> vowely_words(["boom", "tak", "auto", "fiets", "muur"])
+    ['boom', 'auto', 'fiets', 'muur']
+    >>> vowely_words(["Aap", "Noot", "Mies"])
+    ['Aap', 'Noot', 'Mies']
+    >>> vowely_words(["krk", "blb", "plop"])
     []
-    >>> select_double_letters([])
+    >>> vowely_words([])
     []
     """
-    newlist = []
     
-    for word in words:
-        dubbel = False
-        for i in range ((len(word) -1)):
-            if word[i] == word[i + 1]:
-                dubbel = True
-                
-        if dubbel:
-          newlist.append(word)  
-    return newlist
-                
