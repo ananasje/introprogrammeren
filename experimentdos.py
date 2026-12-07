@@ -9,3 +9,5 @@ def select_double_letters(words: list[str]) -> list[str]:
     >>> select_double_letters([])
     []
     """
+    newlist = []
+    
