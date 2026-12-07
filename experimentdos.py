@@ -9,8 +9,7 @@ def has_duplicate(nums: list[int]) -> bool:
     >>> has_duplicate([])
     False
     """
-    i = 0
-    j = i +1
+    
     for i in range (len(nums)):
         for j in range (i + 1, len(nums)):
             if nums[i] == nums[j]:
