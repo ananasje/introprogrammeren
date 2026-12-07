@@ -18,5 +18,5 @@ def select_double_letters(words: list[str]) -> list[str]:
                 newlist.append(word)
                 dubbel = True
                 
-    return newlist
+   return newlist
                 
