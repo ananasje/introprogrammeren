@@ -10,4 +10,4 @@ def count_increases(nums: list[int]) -> int:
     0
     """
     teller = 0
-    for phon
+    for n
