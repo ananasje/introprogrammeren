@@ -10,4 +10,4 @@ def first_drop(nums: list[int]) -> int:
     -1
     """
     
-    while
+    while i <
