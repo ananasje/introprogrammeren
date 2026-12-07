@@ -16,3 +16,6 @@ def vowely_words(words: list[str]) -> list[str]:
         for teken in word:
             if teken in klinkers:
                 teller += 1
+        
+        if teller >= 2:
+            newlist.append(word)
