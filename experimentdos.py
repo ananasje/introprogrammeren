@@ -14,3 +14,4 @@ def select_double_letters(words: list[str]) -> list[str]:
         for i in range word:
             if word[i] == word[i + 1]:
                 
+                
