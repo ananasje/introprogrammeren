@@ -9,4 +9,5 @@ def even_running_totals(nums: list[int]) -> list[int]:
     >>> even_running_totals([])
     []
     """
+    newlist = []
     
