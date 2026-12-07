@@ -15,5 +15,5 @@ def select_double_letters(words: list[str]) -> list[str]:
             if word[i] == word[i + 1]:
                 newlist += word
     
-    return ne
+    return newlist
                 
