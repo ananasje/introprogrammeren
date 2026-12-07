@@ -12,4 +12,4 @@ def digit_sum(n: int) -> int:
     
     totaal = 0
     while n > 0:
-        
+        n
