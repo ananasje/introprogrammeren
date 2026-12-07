@@ -10,4 +10,4 @@ def even_running_totals(nums: list[int]) -> list[int]:
     []
     """
     newlist = []
-    for i in range(len(nums))
+    for i in range(1,len(nums))
