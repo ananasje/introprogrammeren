@@ -11,7 +11,7 @@ def first_drop(nums: list[int]) -> int:
     """
     i = 1
 
-while i < len(nums):
+    while i < len(nums):
         if nums[i] < nums[i + 1]:
             return i 
                 
