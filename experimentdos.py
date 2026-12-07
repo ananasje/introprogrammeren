@@ -10,4 +10,5 @@ def first_repeat(nums: list[int]) -> int:
     -1
     """
     i = 1
-    while i < len(nums)
+    while i < len(nums):
+        if i
