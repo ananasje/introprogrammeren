@@ -10,4 +10,6 @@ def select_double_letters(words: list[str]) -> list[str]:
     []
     """
     newlist = []
-    
+    for word in words:
+        for teken in word:
+            if teken
