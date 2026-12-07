@@ -11,6 +11,6 @@ def even_running_totals(nums: list[int]) -> list[int]:
     """
     
     newlist = []
-    for 
+    
     
                 
