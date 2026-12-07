@@ -9,4 +9,4 @@ def remove_duplicates(s: str) -> str:
     >>> remove_duplicates("")
     ''
     """
-    
+    nieuwestr = ""
