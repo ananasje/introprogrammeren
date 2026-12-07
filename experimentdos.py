@@ -10,4 +10,4 @@ def digit_sum(n: int) -> int:
     0
     """
     
-    while i < 
+    while i 
