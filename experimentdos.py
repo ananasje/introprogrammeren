@@ -1,22 +1,12 @@
-def first_drop(nums: list[int]) -> int:
+def first_repeat(nums: list[int]) -> int:
     """
-    >>> first_drop([3, 7, 5, 9])
+    >>> first_repeat([2, 4, 4, 7])
     2
-    >>> first_drop([1, 2, 3, 4])
+    >>> first_repeat([1, 2, 3])
     -1
-    >>> first_drop([5, 5, 4])
-    2
-    >>> first_drop([])
+    >>> first_repeat([5, 5, 5])
+    1
+    >>> first_repeat([])
     -1
     """
-    i = 1
-
-    while i < len(nums):
-        if  nums[i] < nums[i - 1]:
-            return i 
-                
-        i += 1
-            
-        
-    return -1
-        
+    
