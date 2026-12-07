@@ -14,5 +14,7 @@ def remove_duplicates(s: str) -> str:
         if s[i] != s[i + 1]:
             
             nieuwestr += s[i]
-    
+            
+    if s[i] != s[i + 1]:
+        nieuwestr += s[i]
     return nieuwestr
