@@ -1,21 +1,12 @@
-def remove_duplicates(s: str) -> str:
+def count_increases(nums: list[int]) -> int:
     """
-    >>> remove_duplicates("aaabbcca")
-    'abca'
-    >>> remove_duplicates("aabaca")
-    'abaca'
-    >>> remove_duplicates("aaaa")
-    'a'
-    >>> remove_duplicates("")
-    ''
+    >>> count_increases([2, 5, 3, 7, 9])
+    3
+    >>> count_increases([5, 4, 3, 2])
+    0
+    >>> count_increases([1, 1, 2, 2, 3])
+    2
+    >>> count_increases([])
+    0
     """
-    nieuwestr = ""
-    for i in range(len(s)- 1):
-        if s[i] != s[i + 1]:
-            
-            nieuwestr += s[i]
-            
-    if len(s) > 0:
-        nieuwestr += s[-1]
-        
-    return nieuwestr
+    
