@@ -13,3 +13,6 @@ def digit_sum(n: int) -> int:
     totaal = 0
     while n > 0:
         totaal += n % 10
+        n = n // 10
+        
+    return totaal
