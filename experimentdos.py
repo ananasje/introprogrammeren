@@ -9,3 +9,4 @@ def has_duplicate(nums: list[int]) -> bool:
     >>> has_duplicate([])
     False
     """
+    
