@@ -9,9 +9,9 @@ def first_drop(nums: list[int]) -> int:
     >>> first_drop([])
     -1
     """
-    i = 0
-    
-    while i:
+    i = 1
+
+while i < len(nums):
         if nums[i] < nums[i + 1]:
             return i 
                 
