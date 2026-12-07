@@ -10,7 +10,7 @@ def has_duplicate(nums: list[int]) -> bool:
     False
     """
     zakje = []
-    
+    teller = 0
     for num in nums:
         if num in zakje:
             teller += 1
