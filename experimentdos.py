@@ -14,4 +14,4 @@ def has_duplicate(nums: list[int]) -> bool:
         if num in zakje:
             teller += 1
         else:
-            
+            append
