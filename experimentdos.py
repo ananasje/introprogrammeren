@@ -16,6 +16,6 @@ def remove_duplicates(s: str) -> str:
             nieuwestr += s[i]
             
     if len(s) > 0:
-    nieuwestr += s[-1]
+        nieuwestr += s[-1]
         
     return nieuwestr
