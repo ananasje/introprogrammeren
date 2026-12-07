@@ -13,4 +13,5 @@ def even_running_totals(nums: list[int]) -> list[int]:
     newlist = []
     totaal = 0
     for i in range(1,(len(nums))):
-        if nums[i] 
+        if nums[i] % 2 == 0:
+            
