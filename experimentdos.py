@@ -9,3 +9,5 @@ def first_drop(nums: list[int]) -> int:
     >>> first_drop([])
     -1
     """
+    
+    
