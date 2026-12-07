@@ -10,7 +10,7 @@ def vowely_words(words: list[str]) -> list[str]:
     []
     """
     newlist = []
-    klinkers = 
+    klinkers = "aeiouAEIOU"
     for word in words:
         for teken in word:
             if teken in word:
