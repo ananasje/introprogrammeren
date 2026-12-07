@@ -16,4 +16,5 @@ def even_running_totals(nums: list[int]) -> list[int]:
         if nums[i] % 2 == 0:
             newlist.append(nums[i])
             teller += 1
-            
+        else:
+            if 
