@@ -18,4 +18,4 @@ def even_running_totals(nums: list[int]) -> list[int]:
             newlist.append(nums[i])
             teller += 1
         else:
-            if 
+            if teller 
