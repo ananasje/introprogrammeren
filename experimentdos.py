@@ -11,4 +11,4 @@ def count_increases(nums: list[int]) -> int:
     """
     teller = 0
     for i in range(len(nums)):
-        if num 
+        if i[num]
