@@ -11,5 +11,7 @@ def has_duplicate(nums: list[int]) -> bool:
     """
     zakje = []
     teller = 0
+    i = 0
+    j = i
     for num1 in nums:
         for num2 in (num1, len(nums))
