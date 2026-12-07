@@ -14,5 +14,6 @@ def first_repeat(nums: list[int]) -> int:
         if nums[i] == nums [i + 1]:
             return i
         
+        i += 1
         
     return -1
