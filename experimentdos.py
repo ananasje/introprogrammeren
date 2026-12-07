@@ -9,6 +9,7 @@ def even_running_totals(nums: list[int]) -> list[int]:
     >>> even_running_totals([])
     []
     """
+    
     newlist = []
     totaal = 0
     for i in range(1,(len(nums))):
