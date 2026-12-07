@@ -9,7 +9,7 @@ def has_duplicate(nums: list[int]) -> bool:
     >>> has_duplicate([])
     False
     """
-    zakje = []
+    
     teller = 0
     i = 0
     j = i +1
