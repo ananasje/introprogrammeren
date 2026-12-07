@@ -12,7 +12,7 @@ def has_duplicate(nums: list[int]) -> bool:
     zakje = []
     teller = 0
     i = 0
-    
+    j = i +1
     for i in nums:
         for j in (i, len(nums)):
             if i 
