@@ -9,5 +9,6 @@ def has_duplicate(nums: list[int]) -> bool:
     >>> has_duplicate([])
     False
     """
+    zakje
     for num in nums:
-        if
+        if 
