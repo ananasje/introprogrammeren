@@ -11,6 +11,6 @@ def remove_duplicates(s: str) -> str:
     """
     nieuwestr = ""
     for i in range(1,(len(s))):
-        i
+        i 
     
     return nieuwestr
