@@ -1,20 +1,4 @@
-def even_running_totals(nums: list[int]) -> list[int]:
-    """
-    >>> even_running_totals([2, 3, -1, 4])
-    [2, 4, 8]
-    >>> even_running_totals([1, 1, 1])
-    [2]
-    >>> even_running_totals([-2, 5])
-    [-2]
-    >>> even_running_totals([])
-    []
-    """
-    
-    newlist = []
-    totaal = 0
-    
-    if totaal % 2 == 0:
-        newlist.append(totaal)
+
         
     
                 
