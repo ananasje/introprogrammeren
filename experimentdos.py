@@ -18,5 +18,6 @@ def longest_word(s: str) -> int:
             if teller > langste:
                 langste = teller
                 teller = 0
-    
+    if teller > langste:
+        
     return teller
