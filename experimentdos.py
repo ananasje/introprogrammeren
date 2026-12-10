@@ -22,7 +22,7 @@ def count_digit_words(s: str) -> int:
                     teller += 1
             
             
-        else:
+        elif teken == " ":
             inwoord = False
             numteller = 0
             
