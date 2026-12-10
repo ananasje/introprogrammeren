@@ -17,7 +17,7 @@ def count_digit_words(s: str) -> int:
             inwoord = True
             if teken.isdigit():
                 numteller += 1
-        if numteller > 0:
+                if numteller > 0:
             teller += 1
             
             
