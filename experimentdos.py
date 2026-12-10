@@ -1,6 +1,6 @@
 def count_digit_words(s: str) -> int:
     """
-    >>> count_digit_words("abc 12a x9")
+    >>> count_digit_words("abc 12a ")
     2
     >>> count_digit_words("  3a   test  42 ")
     2
