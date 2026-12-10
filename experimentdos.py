@@ -20,4 +20,4 @@ def count_digit_words(s: str) -> int:
                 teller += 1
             inwoord = True
         else:
-            inwoord =
+            inwoord = False
