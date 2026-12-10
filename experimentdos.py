@@ -14,4 +14,4 @@ def count_digit_words(s: str) -> int:
     for teken in s:
         if teken != " " and inwoord == False:
             teller += 1
-        
+        else:
