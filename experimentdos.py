@@ -13,7 +13,7 @@ def count_digit_words(s: str) -> int:
     teller = 0
     for teken in s:
         if teken != " " and inwoord == False:
-            if 
+            if teken.isdigit()
             teller += 1
             inwoord = True
         else:
