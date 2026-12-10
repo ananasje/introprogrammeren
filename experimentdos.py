@@ -13,7 +13,7 @@ def count_vowel_endings(s: str) -> int:
     teller = 0
     klinkers = "aeiouAEIOU"
     for i in range (len(s)):
-        if s[i] != " " and teken s[i + 1] == " ":
+        if s[i] != " " and s[i + 1] == " ":
             if s[i] in klinkers
             
                 
