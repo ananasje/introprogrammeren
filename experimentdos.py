@@ -22,5 +22,6 @@ def count_digit_words(s: str) -> int:
             
         else:
             inwoord = False
+            numteller = 0
             
     return teller
