@@ -16,7 +16,8 @@ def count_vowel_endings(s: str) -> int:
         if s[i] != " " and s[i + 1] == " ":
             if s[i] in klinkers:
                 teller += 1
-    if i == len
+    if i == (len(s) -1):
+        
     return teller
             
                 
