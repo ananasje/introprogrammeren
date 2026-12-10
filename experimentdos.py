@@ -10,6 +10,6 @@ def sum_before_negative(nums: list[int]) -> int:
     0
     """
     
-    while i > 0:
+    while nums[i > 0:
         return nums 
                 
