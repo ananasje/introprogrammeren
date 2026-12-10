@@ -11,7 +11,7 @@ def first_above(nums: list[int], limit: int) -> int:
     """
     i = 0
     while i < len(nums):
-        if nums[i] > 5:
+        if nums[i] > limit:
             return i 
             
         else:
