@@ -11,6 +11,7 @@ def filter_numbers(nums: list[int], limit: int) -> list[int]:
     """
     newlst = []
     
-    for 
+    for teken in list:
+        if teken 
     
                 
