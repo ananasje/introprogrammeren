@@ -9,4 +9,5 @@ def count_pairs(nums: list[int], target: int) -> int:
     >>> count_pairs([], 5)
     0
     """
-    for i in range(len(s))
+    for i in range(len(nums)):
+        for j in range
