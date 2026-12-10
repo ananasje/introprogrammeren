@@ -14,5 +14,7 @@ def first_above(nums: list[int], limit: int) -> int:
         if nums[i] > 5:
             return i 
             
-        else: r
+        else:
+            i += 1
+    return -1
         
