@@ -11,4 +11,4 @@ def first_above(nums: list[int], limit: int) -> int:
     """
     i = 0
     while i < len(nums):
-        if nums[i] 
+        if nums[i] <
