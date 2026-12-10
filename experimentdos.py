@@ -1,20 +1,12 @@
-def first_above(nums: list[int], limit: int) -> int:
+def count_digit_words(s: str) -> int:
     """
-    >>> first_above([2, 4, 9, 3], 5)
+    >>> count_digit_words("abc 12a x9")
     2
-    >>> first_above([8, 3, 10], 5)
+    >>> count_digit_words("  3a   test  42 ")
+    2
+    >>> count_digit_words("a b c")
     0
-    >>> first_above([1, 2, 3], 5)
-    -1
-    >>> first_above([], 5)
-    -1
+    >>> count_digit_words("")
+    0
     """
-    i = 0
-    while i < len(nums):
-        if nums[i] > limit:
-            return i 
-            
-        else:
-            i += 1
-    return -1
         
