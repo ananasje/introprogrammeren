@@ -1,25 +1,13 @@
-def count_vowel_endings(s: str) -> int:
+def sum_before_negative(nums: list[int]) -> int:
     """
-    >>> count_vowel_endings("Anna eet pasta")
-    2
-    >>> count_vowel_endings("ik ga nu")
-    2
-    >>> count_vowel_endings("boom fiets")
+    >>> sum_before_negative([3, 5, 2, -4, 10])
+    10
+    >>> sum_before_negative([1, 2, 3])
+    6
+    >>> sum_before_negative([-2, 4, 8])
     0
-    >>> count_vowel_endings("  ava   ok  oma  ")
-    2
+    >>> sum_before_negative([])
+    0
     """
     
-    teller = 0
-    klinkers = "aeiouAEIOU"
-    
-    for i in range (len(s) -1):
-        if s[i] != " " and s[i + 1] == " ":
-            if s[i] in klinkers:
-                teller += 1
-    if len(s) > 0 and s[-1] in klinkers:
-        teller += 1
-            
-    return teller
-            
                 
