@@ -3,7 +3,8 @@ heeft_cijfer = False
 
 for teken in s:
     if teken in "0123456789":
-        # Wat moet hier gebeuren?
+        heeft_cijfer = True
+        teller += 1
 
     elif teken == " ":
         # Als het woord een cijfer bevatte:
