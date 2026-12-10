@@ -14,6 +14,6 @@ def filter_numbers(nums: list[int], limit: int) -> list[int]:
     for num in nums:
         if teken > limit:
             newlst.append(teken)
-    return filter_numbers
+    return newlst
     
                 
