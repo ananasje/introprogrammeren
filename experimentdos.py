@@ -10,5 +10,5 @@ def count_digit_words(s: str) -> int:
     0
     """
     for teken in s:
-        if teken 
+        if teken != " "
         
