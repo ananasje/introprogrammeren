@@ -9,8 +9,11 @@ def count_pairs(nums: list[int], target: int) -> int:
     >>> count_pairs([], 5)
     0
     """
-    teller
+    teller = 0
     for i in range(len(nums)):
         for j in range (i + 1 , len(nums)):
-            if nums[i] + nums [j] == target
+            if nums[i] + nums [j] == target:
+                teller += 1
+    
+    return teller
                 
