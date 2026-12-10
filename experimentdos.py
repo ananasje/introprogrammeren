@@ -9,4 +9,5 @@ def first_above(nums: list[int], limit: int) -> int:
     >>> first_above([], 5)
     -1
     """
+    i = 0
     
