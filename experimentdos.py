@@ -11,6 +11,6 @@ for teken in s:
             teller += 1
         heeft_cijfer = False
 
-# Vergeet het laatste woord niet!
+
 
 return teller
