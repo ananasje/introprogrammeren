@@ -1,22 +1,25 @@
-x = 1
-y = 2
-unit_price = 3
-
-pipi = 67
-rating = 3.11
-Wanneer_wc = False
-pipi_naam = "Gele \npipi"
-spreuk= "Nya itchi ni san"
-#nya itchi ni san arigatoes
-
-print (len(pipi_naam))
-print (pipi_naam[-1])
-print (pipi_naam[0:])
-print(pipi_naam.upper())
-print(spreuk.title())
-
-print("kaka" not in pipi_naam)
-
-for number in range(6):
-    print("auch", number +2,)
+def count_vowel_endings(s: str) -> int:
+    """
+    >>> count_vowel_endings("Anna eet pasta")
+    2
+    >>> count_vowel_endings("ik ga nu")
+    2
+    >>> count_vowel_endings("boom fiets")
+    0
+    >>> count_vowel_endings("  ava   ok  oma  ")
+    2
+    """
+    
+    teller = 0
+    klinkers = "aeiouAEIOU"
+    
+    for i in range (len(s) -1):
+        if s[i] != " " and s[i + 1] == " ":
+            if s[i] in klinkers:
+                teller += 1
+    if len(s) > 0 and s[-1] in klinkers:
+        teller += 1
+            
+    return teller
+            
     
