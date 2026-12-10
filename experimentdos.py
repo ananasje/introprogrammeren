@@ -15,3 +15,4 @@ def first_above(nums: list[int], limit: int) -> int:
             return i 
         else:
             i += 1
+        
