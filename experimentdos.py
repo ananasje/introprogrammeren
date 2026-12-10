@@ -18,7 +18,7 @@ def count_digit_words(s: str) -> int:
                 numteller += 1
             if numteller > 0:
                 teller += 1
-        inwoord = True
+            inwoord = True
             
         else:
             inwoord = False
