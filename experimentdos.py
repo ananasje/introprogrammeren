@@ -9,7 +9,7 @@ def sum_before_negative(nums: list[int]) -> int:
     >>> sum_before_negative([])
     0
     """
-    
+    totaal = 0
     while nums[i] > 0:
         return nums[i] + nums[i+1]
                 
