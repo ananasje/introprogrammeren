@@ -9,5 +9,5 @@ def count_vowel_endings(s: str) -> int:
     >>> count_vowel_endings("  ava   ok  oma  ")
     2
     """
-    
+    inwoord
                 
