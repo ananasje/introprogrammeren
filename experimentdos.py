@@ -1,23 +1,12 @@
-def longest_word(s: str) -> int:
+def first_above(nums: list[int], limit: int) -> int:
     """
-    >>> longest_word("ik studeer python")
-    7
-    >>> longest_word("kat hond")
-    4
-    >>> longest_word("  a   appel  ")
-    5
-    >>> longest_word("")
+    >>> first_above([2, 4, 9, 3], 5)
+    2
+    >>> first_above([8, 3, 10], 5)
     0
+    >>> first_above([1, 2, 3], 5)
+    -1
+    >>> first_above([], 5)
+    -1
     """
-    teller = 0
-    langste = 0
-    for teken in s:
-        if teken != " ":
-            teller += 1
-        else:
-            if teller > langste:
-                langste = teller
-            teller = 0
-    if teller > langste:
-        langste = teller
-    return langste
+    
