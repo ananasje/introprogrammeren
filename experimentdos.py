@@ -10,4 +10,4 @@ def first_above(nums: list[int], limit: int) -> int:
     -1
     """
     i = 0
-    while 
+    while i 
