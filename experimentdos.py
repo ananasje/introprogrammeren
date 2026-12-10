@@ -10,6 +10,7 @@ for teken in s:
         if heeft_cijfer == True:
             teller += 1
         heeft_cijfer = False
+        
 if heeft_cijfer == True:
         teller += 1
 
