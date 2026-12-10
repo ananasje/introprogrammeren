@@ -11,5 +11,5 @@ def sum_before_negative(nums: list[int]) -> int:
     """
     totaal = 0
     while nums[i] > 0:
-        return nums[i] + nums[i+1]
+        r
                 
