@@ -9,7 +9,7 @@ def count_digit_words(s: str) -> int:
     >>> count_digit_words("")
     0
     """
-    inwoord 
+    inwoord = False
     for teken in s:
         if teken != " " and
         
