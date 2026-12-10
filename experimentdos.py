@@ -1,18 +1,11 @@
-def sum_before_negative(nums: list[int]) -> int:
+def count_pairs(nums: list[int], target: int) -> int:
     """
-    >>> sum_before_negative([3, 5, 2, -4, 10])
-    10
-    >>> sum_before_negative([1, 2, 3])
-    6
-    >>> sum_before_negative([-2, 4, 8])
+    >>> count_pairs([1, 2, 3, 2], 4)
+    2
+    >>> count_pairs([2, 2, 2], 4)
+    3
+    >>> count_pairs([1, 3, 5], 10)
     0
-    >>> sum_before_negative([])
+    >>> count_pairs([], 5)
     0
     """
-    totaal = 0
-    i = 0
-    while i < len(nums) and nums[i] >= 0:
-        totaal += nums[i]
-        i += 1
-    return totaal
-                
