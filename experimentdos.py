@@ -11,5 +11,5 @@ def count_vowel_endings(s: str) -> int:
     """
     inwoord = False
     for teken in s:
-        if teken =="s"
+        if teken == " "
                 
