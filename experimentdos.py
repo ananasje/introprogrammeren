@@ -9,9 +9,7 @@ for teken in s:
     elif teken == " ":
         if heeft_cijfer == True:
             teller += 1
-        
-
-        # Begin opnieuw voor het volgende woord
+        heeft_cijfer = False
 
 # Vergeet het laatste woord niet!
 
