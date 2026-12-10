@@ -11,7 +11,7 @@ for teken in s:
             teller += 1
         heeft_cijfer = False
 if heeft_cijfer == True:
-            teller += 1
+        teller += 1
 
 
 return teller
