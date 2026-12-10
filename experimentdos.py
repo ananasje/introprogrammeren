@@ -9,6 +9,8 @@ def longest_word(s: str) -> int:
     >>> longest_word("")
     0
     """
+    teller = 0
     for teken in s:
         if teken != " ":
-            t
+            teller += 1
+            
