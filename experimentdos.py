@@ -7,7 +7,7 @@ for teken in s:
         teller += 1
 
     elif teken == " ":
-        if 
+        if heeft
         # verhoog teller
 
         # Begin opnieuw voor het volgende woord
