@@ -20,11 +20,11 @@ def select_not_lower(strs: list[str]) -> list[object]:
     return [gekozen, aantal_overgeslagen]
     
 #def zip_strings(strs: list[str]) -> str:
-    """
-    >>> zip_strings(["abc", "de", "f"])
-    'adfbec'
-    >>> zip_strings(["aa", "bb", "cc"])
-    'abcabc'
+    #"""
+    #>>> zip_strings(["abc", "de", "f"])
+    #'adfbec'
+    #>>> zip_strings(["aa", "bb", "cc"])
+    #'abcabc'
     """
     
     
