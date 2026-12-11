@@ -29,7 +29,7 @@ def select_not_lower(strs: list[str]) -> list[object]:
     
 def remove_prefix(s: str, prefix: str) -> str:
     """
-    >>>remove_prefix()
+    >>>remove_prefix(")
     """
     for 
     
