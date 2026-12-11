@@ -27,7 +27,7 @@ def zip_strings(strs: list[str]) -> str:
     'abcabc'
     """
     for i in range (len(strs)):
-        for 
+        for j in 
     
     
     
