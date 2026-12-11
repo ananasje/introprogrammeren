@@ -21,5 +21,5 @@ def select_not_lower(strs: list[str]) -> list[object]:
     
 def zip_strings(strs: list[str]) -> str:
     """
-    >>> zip_strings(["abc", "d"])
+    >>> zip_strings(["abc", "de", "f"])
     """
