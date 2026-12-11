@@ -6,6 +6,8 @@ def select_not_lower(strs: list[str]) -> list[object]:
     [[''], 0]
     >>> select_not_lower(["ROEPEN", "MAAR", "HALLO"])
     [['ROEPEN', 'MAAR', 'HALLO'], 0]
+    >>> select_not_lower(["ROEPEN", "MAAR", "HALLO"])
+    [['ROEPEN', 'MAAR', 'HALLO'], 0]
     
     """
     gekozen = []
