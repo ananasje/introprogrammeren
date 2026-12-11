@@ -8,5 +8,5 @@ def select_not_lower(strs: list[str]) -> list[object]:
     [['ROEPEN', 'MAAR', 'HALLO'], 0]
     """
     
-    for teken in strs:
-        
+    for word in strs:
+        if teken
