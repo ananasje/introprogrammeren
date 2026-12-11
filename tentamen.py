@@ -5,6 +5,6 @@ def select_not_lower(strs: list[str]) -> list[object]:
     >>> select_not_lower([""])
     [[''], 0]
     >>> select_not_lower(["ROEPEN", "MAAR", "HALLO"])
-    [[], 0]
+    [['ROEPEN', 'MAAR', "HALLO"], 0]
     """
     
