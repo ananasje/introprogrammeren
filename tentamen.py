@@ -37,7 +37,7 @@ def remove_prefix(s: str, prefix: str) -> str:
     nieuwestr = ""
     for i in range(len(s)):
         for j in range(len(prefix)):
-            if s[i] != s[j]:
+            if s[i] != prefix[j]:
                 nieuwestr += s[i]
     
     return nieuwestr
