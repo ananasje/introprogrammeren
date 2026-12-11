@@ -7,7 +7,7 @@ def select_not_lower(strs: list[str]) -> list[object]:
     >>> select_not_lower(["ROEPEN", "MAAR", "HALLO"])
     [['ROEPEN', 'MAAR', 'HALLO'], 0]
     """
-    
+    gekozen = []
     for word in strs:
         if word.isupper():
             
