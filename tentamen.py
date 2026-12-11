@@ -26,7 +26,7 @@ def zip_strings(strs: list[str]) -> str:
     >>> zip_strings(["aa", "bb", "cc"])
     'abcabc'
     """
-    for teken i
+    for word in st
     
     
     
