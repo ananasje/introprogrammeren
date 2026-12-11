@@ -34,7 +34,7 @@ def remove_prefix(s: str, prefix: str) -> str:
     >>>remove_prefix("stamppot", "stamp")
     'pot'
     """
-    for i in range 
+    for i in range(s)
         
     
     
