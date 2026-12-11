@@ -19,7 +19,7 @@ def select_not_lower(strs: list[str]) -> list[object]:
             gekozen.append(word)
     return [gekozen, aantal_overgeslagen]
     
-def zip_strings(strs: list[str]) -> str:
+#def zip_strings(strs: list[str]) -> str:
     """
     >>> zip_strings(["abc", "de", "f"])
     'adfbec'
