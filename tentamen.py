@@ -28,7 +28,7 @@ def zip_strings(strs: list[str]) -> str:
     """
     nieuwestr = ""
     for i in range (len(strs)):
-        f
+        
     
     
     
