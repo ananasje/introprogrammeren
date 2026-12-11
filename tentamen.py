@@ -27,7 +27,8 @@ def select_not_lower(strs: list[str]) -> list[object]:
     #'abcabc'
     #"""
     
-def remove_prefix(s: str, prefix: str)
+def remove_prefix(s: str, prefix: str) -> str:
+    
     
     
     
