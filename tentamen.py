@@ -25,9 +25,9 @@ def select_not_lower(strs: list[str]) -> list[object]:
     #'adfbec'
     #>>> zip_strings(["aa", "bb", "cc"])
     #'abcabc'
-    """
+    #"""
     
-    
+def remove_pre
     
     
     
