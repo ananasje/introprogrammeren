@@ -22,7 +22,9 @@ def zip_strings(strs: list[str]) -> str:
         if word > langste:
             langste = word
             
+    nieuwestr = ""
     for i in range (len(langste)):
+        
         
         
     
