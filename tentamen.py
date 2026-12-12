@@ -6,7 +6,7 @@ def zip_strings(strs: list[str]) -> str:
     'abcabc'
     >>> zip_strings(["hello", "WORLD"])
 'hWeOlRlOd'
->>> zip_strings(["a", "bcdef"])
+    >>> zip_strings(["a", "bcdef"])
 'abcdef'
 >>> zip_strings(["abc", "", "xy"])
 "axbyc"
