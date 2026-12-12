@@ -5,7 +5,7 @@ def zip_strings(strs: list[str]) -> str:
     >>> zip_strings(["aa", "bb", "cc"])
     'abcabc'
     >>> zip_strings(["hello", "WORLD"])
-'hWeOlRlOd'
+    'hWeOlRlOd'
     >>> zip_strings(["a", "bcdef"])
 'abcdef'
 >>> zip_strings(["abc", "", "xy"])
