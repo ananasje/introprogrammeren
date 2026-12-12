@@ -5,7 +5,7 @@ def zip_strings(strs: list[str]) -> str:
     for word in strs:
         if word > langste:
             langste = word
-    for i in range (len(word:
+    for i in range (len(word)):
         
     
     
