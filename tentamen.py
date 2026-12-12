@@ -13,6 +13,7 @@ def column_sums(rows: list[list[int]]) -> list[int]:
     """
     langste = 0
     totaal = 0
+    nieuwelst = []
     for nums in rows:
         if len(nums) > langste:
             langste = len(nums)
