@@ -21,6 +21,5 @@ def vowel_counts(words: list[str]) -> list[int]:
                 teller += 1
                 
     nieuwelst.append(teller)
-    teller = 0
     
     return nieuwelst
