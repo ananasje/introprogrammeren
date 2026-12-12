@@ -24,7 +24,7 @@ def zip_strings(strs: list[str]) -> str:
             
     nieuwestr = ""
     for i in range (len(langste)):
-        for word in range(len(l))
+        for word in range(len())
         
         
     
