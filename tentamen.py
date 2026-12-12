@@ -12,7 +12,7 @@ def column_sums(rows: list[list[int]]) -> list[int]:
     []
     """
     langste = 0
-    
+    totaal = 0
     for num in nums:
         if len(nums) > langste:
             langste = len(nums)
