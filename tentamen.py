@@ -11,6 +11,7 @@ def column_sums(rows: list[list[int]]) -> list[int]:
     >>> column_sums([[], []])
     []
     """
+    langste = 
     
     for num in nums:
         if 
