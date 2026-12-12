@@ -13,7 +13,7 @@ def interleave_filtered(s1: str, s2: str) -> str:
     """
     nieuwestr = ""
     for i in s1 and i in s2:
-        if
+        if s1[i].isalpha()
     
     
     
