@@ -20,7 +20,7 @@ def column_sums(rows: list[list[int]]) -> list[int]:
     
     for i in range(len(rows)):
         for nums in rows:
-            
+            if 
         
     
     
