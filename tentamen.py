@@ -16,6 +16,7 @@ def zip_strings(strs: list[str]) -> str:
     >>> zip_strings([""])
     ''
     """
+    
     langste = 0
     for word in strs:
         if word > langste:
