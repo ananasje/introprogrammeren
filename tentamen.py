@@ -26,7 +26,7 @@ def zip_strings(strs: list[str]) -> str:
     for i in range (langste):
         for word in strs:
             if word[i] < len(word)
-            nieuwestr += word[i]
+                nieuwestr += word[i]
         
         
     
