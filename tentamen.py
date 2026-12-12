@@ -18,5 +18,5 @@ def vowely_words(words: list[str]) -> list[str]:
                 teller += 1
         
         if teller >= 2:
-            
+            nieuwelst.append(word)
                 
