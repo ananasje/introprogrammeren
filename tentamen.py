@@ -17,4 +17,6 @@ def interleave_filtered(s1: str, s2: str) -> str:
             nieuwestr += s1[i]
             nieuwestr += s1[i]
     
+    return nieuwestr
+    
     
