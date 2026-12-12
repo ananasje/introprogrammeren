@@ -11,7 +11,7 @@ def column_sums(rows: list[list[int]]) -> list[int]:
     >>> column_sums([[], []])
     []
     """
-    langste = 
+    langste = 0
     
     for num in nums:
         if 
