@@ -1,25 +1,16 @@
-def vowel_counts(words: list[str]) -> list[int]:
+def vowely_words(words: list[str]) -> list[str]:
     """
-    >>> vowel_counts(["kat", "boom", "vis"])
-    [1, 2, 1]
-
-    >>> vowel_counts(["hallo", "wereld"])
-    [2, 2]
-
-    >>> vowel_counts(["", "xyz"])
-    [0, 0]
-
-    >>> vowel_counts([])
+    >>> vowely_words(["boom", "tak", "auto", "fiets", "muur"])
+    ['boom', 'auto', 'fiets', 'muur']
+    >>> vowely_words(["Aap", "Noot", "Mies"])
+    ['Aap', 'Noot', 'Mies']
+    >>> vowely_words(["krk", "blb", "plop"])
+    []
+    >>> vowely_words([])
     []
     """
-    nieuwelst = []
-    klinkers = "aeiouAEIOU"
+    
     for word in words:
-        teller = 0
         for teken in word:
             if teken in klinkers:
-                teller += 1
                 
-        nieuwelst.append(teller)
-    
-    return nieuwelst
