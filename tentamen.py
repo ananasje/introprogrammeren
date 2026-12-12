@@ -11,5 +11,8 @@ def vowel_counts(words: list[str]) -> list[int]:
     vowel_counts([])
     []
     """
-    
+    for word in list:
+        for teken in word:
+            if teken in klinkers:
+                teken
     
