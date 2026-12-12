@@ -1,5 +1,6 @@
 def vowel_counts(words: list[str]) -> list[int]:
-    """vowel_counts(["kat", "boom", "vis"])
+    """
+    vowel_counts(["kat", "boom", "vis"])
     [1, 2, 1]
 
     vowel_counts(["hallo", "wereld"])
