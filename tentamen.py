@@ -10,4 +10,6 @@ def encrypt(s: str) -> str:
     ''
     """
     alfabet = "abcdefghijklmnopqrstuvwxyz"
-omgekeerd = "zyxwvutsrqponmlkjihgfedcba"
+    omgekeerd = "zyxwvutsrqponmlkjihgfedcba"
+    for teken in s:
+        if 
