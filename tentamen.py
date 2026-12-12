@@ -7,14 +7,14 @@ def zip_strings(strs: list[str]) -> str:
     >>> zip_strings(["hello", "WORLD"])
     'hWeOlRlOd'
     >>> zip_strings(["a", "bcdef"])
-'abcdef'
->>> zip_strings(["abc", "", "xy"])
-"axbyc"
->>> zip_strings([])
-''
->>> zip_strings([""])
-''
-"""
+    'abcdef'
+    >>> zip_strings(["abc", "", "xy"])
+    "axbyc"
+    >>> zip_strings([])
+    ''
+    >>> zip_strings([""])
+    ''
+    """
     langste = 0
     for word in strs:
         if word > langste:
