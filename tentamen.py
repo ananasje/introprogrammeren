@@ -16,5 +16,7 @@ def vowel_counts(words: list[str]) -> list[int]:
     for word in list:
         for teken in word:
             if teken in klinkers:
-                
+                teller += 1
+        nieuwelst.append(teller)
+        teller =à
     
