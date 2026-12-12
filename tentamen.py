@@ -9,4 +9,5 @@ def encrypt(s: str) -> str:
     >>> encrypt("")
     ''
     """
-    
+    alfabet = "abcdefghijklmnopqrstuvwxyz"
+omgekeerd = "zyxwvutsrqponmlkjihgfedcba"
