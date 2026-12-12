@@ -11,7 +11,7 @@ def interleave_filtered(s1: str, s2: str) -> str:
     >>> interleave_filtered("", "abc")
     ''
     """
-    
+    for i in s1 
     
     
     
