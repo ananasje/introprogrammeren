@@ -12,7 +12,7 @@ def column_sums(rows: list[list[int]]) -> list[int]:
     []
     """
     
-    
+    for 
         
     
     
