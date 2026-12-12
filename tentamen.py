@@ -23,6 +23,7 @@ def column_sums(rows: list[list[int]]) -> list[int]:
             if i < len(nums):
                 totaal += nums[i]
             nieuwelst  += totaal
+            totaal = 0
         
     
     
