@@ -24,7 +24,8 @@ def column_sums(rows: list[list[int]]) -> list[int]:
                 totaal += nums[i]
         nieuwelst  += totaal
         totaal = 0
-        
+    
+    return nieuwelst
         
     
     
