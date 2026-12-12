@@ -15,7 +15,9 @@ def column_sums(rows: list[list[int]]) -> list[int]:
     
     for num in nums:
         if len(nums) > langste:
-            langste = 
+            langste = len(nums)
+    
+    for 
         
     
     
