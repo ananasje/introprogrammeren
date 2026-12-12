@@ -12,7 +12,7 @@ def interleave_filtered(s1: str, s2: str) -> str:
     ''
     """
     for i in s1 and i in s2:
-        if 
+        if
     
     
     
