@@ -18,8 +18,8 @@ def zip_strings(strs: list[str]) -> str:
     """
     
     langste = 0
-    for len(word in strs:
-        if word > langste:
+    for len(word) in strs:
+        if len(word > langste:
             langste = word
             
     nieuwestr = ""
