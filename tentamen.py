@@ -1,1 +1,17 @@
-def select_not_lower(strs: list[str]) -> list[object]:
+def interleave_filtered(s1: str, s2: str) -> str:
+    """
+    >>> interleave_filtered("abc", "XYZ")
+    'aXbYcZ'
+    >>> interleave_filtered("a2bc", "WXYZ")
+    'aWbYcZ'
+    >>> interleave_filtered("abcde", "XY")
+    'aXbY'
+    >>> interleave_filtered("1a3", "XbZ")
+    'ab'
+    >>> interleave_filtered("", "abc")
+    ''
+    """
+    
+    
+    
+    
