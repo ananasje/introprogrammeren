@@ -1,2 +1,12 @@
-alfabet = "abcdefghijklmnopqrstuvwxyz"
-omgekeerd = "zyxwvutsrqponmlkjihgfedcba"
+def encrypt(s: str) -> str:
+    """
+    >>> encrypt("abc")
+    'zyx'
+    >>> encrypt("hello")
+    'svool'
+    >>> encrypt("xyz")
+    'cba'
+    >>> encrypt("")
+    ''
+    """
+    
