@@ -16,7 +16,8 @@ def chunk(nums: list[int], size: int) -> list[list[int]]:
         if len(zakje) == size :
             nieuwelst.append(zakje)
             zakje = []
-    if len(zakje) 
+    if len(zakje) != 0:
+        
             
     return nieuwelst
         
