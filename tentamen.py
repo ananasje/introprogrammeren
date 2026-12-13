@@ -15,5 +15,5 @@ def interleave(a: list[int], b: list[int]) -> list[int]:
     nieuwelst = []
     while i < len(a) and j < len(b):
         nieuwelst.append(a[i])
-        nieuwelst.append(b[i])
+        nieuwelst.append(b[j])
         
