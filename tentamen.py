@@ -17,6 +17,6 @@ def merge_lists(a: list[int], b: list[int]) -> list[int]:
                 nieuwelst.append(a[i])
             
             else:
-                
+                nieuwelst.append(a[i])
     
     
