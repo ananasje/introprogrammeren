@@ -19,6 +19,6 @@ def is_sorted(nums: list[int]) -> bool:
         if nums[i + 1] == nums[i] +1:
             return True
         
-        if nums 
+        if nums[i]
         else:
             return False
