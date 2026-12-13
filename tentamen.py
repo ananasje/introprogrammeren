@@ -25,8 +25,8 @@ def merge_lists(a: list[int], b: list[int]) -> list[int]:
     nieuwelst.append(a[i])
     i += 1
 
-while j < len(b):
-    nieuwelst.append(b[j])
+    while j < len(b):
+        nieuwelst.append(b[j])
     j += 1
     
             
