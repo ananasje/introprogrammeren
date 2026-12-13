@@ -17,3 +17,5 @@ def is_strictly_increasing(nums: list[int]) -> bool:
             return True
         else:
             return False
+    
+    return True
