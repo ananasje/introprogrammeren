@@ -14,7 +14,7 @@ def smallest_index(nums: list[int]) -> int:
 
     for i in range(1, len(nums)):
         if nums[i] < nums[kleinste_index]:
-            kleinste_index = ...
+            kleinste_index = nums[i]
 
     return kleinste_index
     
