@@ -19,7 +19,7 @@ def merge_lists(a: list[int], b: list[int]) -> list[int]:
             nieuwelst.append(a[i])
             i + 1
         else:
-            nieuwelst.append(b[i])
+            nieuwelst.append(b[j])
             i + 1
     return nieuwelst
     
