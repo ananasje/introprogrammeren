@@ -18,7 +18,7 @@ def interleave(a: list[int], b: list[int]) -> list[int]:
     
     if len(a) < len(b):
     grens = len(a)
-else:
+    else:
     grens = len(b)
     
     
