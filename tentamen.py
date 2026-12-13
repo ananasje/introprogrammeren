@@ -16,7 +16,7 @@ def smallest_index(nums: list[int]) -> int:
             tussenstop += i
             
     if tussenstop < kleinstegetal:
-        kleinstegetal = tussenstop
+        kleinstegetal += tussenstop
         
     return kleinstegetal
     
