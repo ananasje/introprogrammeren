@@ -12,17 +12,4 @@ def is_sorted(nums: list[int]) -> bool:
     True
     """
     
-    for i in range (len(nums)):
-        if len(nums) == 1 :
-            return True
-        if len(nums) == 0 :
-            return True
-            
-        if nums[i + 1] == (nums[i] +1):
-            return True
-        
-        if nums[i] == nums[i+1]:
-            return True
-            
-        else:
-            return False
+    for i in range range(len(nums) - 1)
