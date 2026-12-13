@@ -5,7 +5,7 @@ def chunk(nums: list[int], size: int) -> list[list[int]]:
     >>> chunk([1, 2, 3, 4, 5], 2)
     [[1, 2], [3, 4], [5]]
     >>> chunk([], 2)
-    [[1, 2], [3, 4], [5]]
+    []
     """
     groep = []
     lijst = []
