@@ -9,4 +9,4 @@ def find_smallest(nums: list[int]) -> int:
     >>> find_smallest([6])
     6
     """
-    kl
+    klein
