@@ -7,4 +7,5 @@ def chunk(nums: list[int], size: int) -> list[list[int]]:
     for num in nums:
         groep.append(num)
         
-        if len(groep) == 
+        if len(groep) == size:
+            
