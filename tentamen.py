@@ -12,8 +12,9 @@ def common_elements(a: list[int], b: list[int]) -> list[int]:
     >>> common_elements([2, 4, 6], [2, 4, 6])
     [2, 4, 6]
     """
-    
+    nieuwelst = []
     for i in range(len(a)):
-        for j in range(1)
+        for j in range(i + 1, len(b)):
+            if i is not in 
     
     
