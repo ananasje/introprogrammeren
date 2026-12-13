@@ -18,5 +18,7 @@ def duplicate_values(nums: list[int]) -> list[int]:
             if nums[i] == nums[j]:
                 nieuwelst.append(nums[i])
     
+    return nieuwelst
+    
     
     
