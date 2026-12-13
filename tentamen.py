@@ -12,6 +12,6 @@ def merge_lists(a: list[int], b: list[int]) -> list[int]:
     
     nieuwelst = []
     for i in range(len(a)):
-        for j in range(ilen(b))
+        for j in range(len(b))
     
     
