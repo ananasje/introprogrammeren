@@ -12,8 +12,8 @@ def merge_descending(a: list[int], b: list[int]) -> list[int]:
     >>> merge_descending([5, 5], [5, 6])
     [6, 5, 5, 5]
     """
-    i = -1
-    j = -1
+    i = len(a) - 1
+    j = len(b) - 1
     nieuwelst = []
     while i < len(a) and j < len(b):
         if a[i] > b[j]:
