@@ -21,5 +21,5 @@ def merge_descending(a: list[int], b: list[int]) -> list[int]:
             i += 1
         else:
             nieuwelst.append(b[j])
-    
+            j += 1
     return nieuwelst
