@@ -9,6 +9,8 @@ def interleave(a: list[int], b: list[int]) -> list[int]:
     >>> interleave([1, 2], [3, 4])
     [1, 3, 2, 4]
 
->>> interleave([], [])
-[]
+    >>> interleave([], [])
+    []
     """
+    
+    
