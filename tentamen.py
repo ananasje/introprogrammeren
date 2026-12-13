@@ -13,3 +13,5 @@ def merge_sorted(a: list[int], b: list[int]) -> list[int]:
     for i in range(len(a)) and j in range(len(b)):
         if a[i] < b[j]:
             nieuwelst.append(a[i])
+        else:
+            
