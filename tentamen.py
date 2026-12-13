@@ -10,7 +10,7 @@ def smallest_index(nums: list[int]) -> int:
     -1
     """
     kleinstegetal = 0
-    
+    tussenstop = 0
     for i in range(len(nums) -1):
         if nums[i] < nums[i + 1]
         kleinstegetal = i
