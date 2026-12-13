@@ -13,7 +13,7 @@ def chunk(nums: list[int], size: int) -> list[list[int]]:
     for i in range(len(nums)):
         zakje.append(nums[i])
             
-        if len(zakje) < size :
+        if len(zakje) == size :
             nieuwelst.append(zakje)
             zakje = []
             
