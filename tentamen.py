@@ -1,32 +1,16 @@
-def merge_lists(a: list[int], b: list[int]) -> list[int]:
+def is_sorted(nums: list[int]) -> bool:
     """
-    >>> merge_lists([1, 4, 7], [2, 3, 8])
-    [1, 2, 3, 4, 7, 8]
-
-    >>> merge_lists([1, 3, 5], [2, 4, 6])
-    [1, 2, 3, 4, 5, 6]
-
-    >>> merge_lists([], [2, 4])
-    [2, 4]
+    >>> is_sorted([1, 2, 3, 4])
+    True
+    >>> is_sorted([1, 3, 2, 4])
+    False
+    >>> is_sorted([5, 5, 5])
+    True
+    >>> is_sorted([])
+    True
+    >>> is_sorted([7])
+    True
     """
     
-    nieuwelst = []
-    i = 0
-    j = 0
-    while i < len(a) and j < len(b):
-        if a[i] < b[j]:
-            nieuwelst.append(a[i])
-            i += 1
-        else:
-            nieuwelst.append(b[j])
-            j += 1
-            
-    while i < len(a):
-        nieuwelst.append(a[i])
-        i += 1
-    while j < len(b):
-        nieuwelst.append(b[j])
-        j += 1
     
-    return nieuwelst
     
