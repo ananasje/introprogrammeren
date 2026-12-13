@@ -1,21 +1,13 @@
-def encrypt(s: str) -> str:
+vdef duplicate_values(nums: list[int]) -> list[int]:
     """
-    >>> encrypt("abc")
-    'zyx'
-    >>> encrypt("hello")
-    'svool'
-    >>> encrypt("xyz")
-    'cba'
-    >>> encrypt("")
-    ''
-    """
-    alfabet = "abcdefghijklmnopqrstuvwxyz"
-    omgekeerd = "zyxwvutsrqponmlkjihgfedcba"
-    nieuwestr = ""
-    for i in range (len(s)):
-        if s[i] in alfabet:
-            positie = alfabet.index(s[i])
-            
-            nieuwestr += omgekeerd[positie]
-    
-    return nieuwestr
+    >>> duplicate_values([4, 2, 4, 3, 2, 2])
+    [4, 2]
+    >>> duplicate_values([5, 5, 5])
+    [5]
+    >>> duplicate_values([1, 2, 3, 4])
+    []
+    >>> duplicate_values([])
+    []
+    >>> duplicate_values([7, 3, 7, 3, 9])
+    [7, 3]
+    ""
