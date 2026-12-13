@@ -12,3 +12,5 @@ def rotate(nums: list[int]) -> list[int]:
     >>> rotate([])
     []
     """
+    
+    
