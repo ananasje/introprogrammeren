@@ -17,6 +17,6 @@ def common_elements(a: list[int], b: list[int]) -> list[int]:
         for j in range(i + 1, len(b)):
             if a[i] == b[j]:
                 if not in nieuwelst:
-                    
+                    nieuwelst.append
     
     
