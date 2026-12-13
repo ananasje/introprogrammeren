@@ -9,5 +9,5 @@ def chunk(nums: list[int], size: int) -> list[list[int]]:
     """
     nieuwelst = []
     zakje = []
-    grens
+    
     for 
