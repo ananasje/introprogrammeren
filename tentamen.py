@@ -11,4 +11,4 @@ def merge_sorted(a: list[int], b: list[int]) -> list[int]:
     """
     
     for i in range(len(a)):
-        for i in range(len(a)):
+        for i in range(len(b)):
