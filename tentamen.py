@@ -21,7 +21,7 @@ def merge_sorted(a: list[int], b: list[int]) -> list[int]:
             nieuwelst.append(b[j])
             j += 1
     while i < len(a):
-    nieuwelst.append(____)
+    nieuwelst.append(a[i])
     i += 1
 
 while j < len(b):
