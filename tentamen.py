@@ -16,3 +16,5 @@ def encrypt(s: str) -> str:
         if s[i] in alfabet:
             alfabet[i] = omgekeerd[i]
             nieuwestr += omgekeerd[i]
+    
+    
