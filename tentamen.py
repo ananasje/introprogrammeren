@@ -1,3 +1,18 @@
+def common_elements(a: list[int], b: list[int]) -> list[int]:
+    """
+    >>> common_elements([1, 3, 5, 8], [2, 3, 5, 7, 8])
+    [3, 5, 8]
 
+    >>> common_elements([1, 2, 4], [3, 5, 6])
+    []
+
+    >>> common_elements([], [1, 2])
+    []
+
+    >>> common_elements([2, 4, 6], [2, 4, 6])
+    [2, 4, 6]
+    """
+    
+    
     
     
