@@ -17,4 +17,5 @@ def rotate_left(nums: list[int]) -> list[int]:
         
     
     nieuwelst.append(nums[0])
+    
     return nieuwelst
