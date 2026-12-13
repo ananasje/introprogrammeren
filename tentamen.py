@@ -4,8 +4,9 @@ def chunk(nums: list[int], size: int) -> list[list[int]]:
     [[1, 2], [3, 4], [5, 6]]
     """
     groep = []
+    lijst = []
     for num in nums:
         groep.append(num)
         
         if len(groep) == size:
-            
+            lijst.append(groep)
