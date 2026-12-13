@@ -1,12 +1,12 @@
-def move_smallest_to_front(nums: list[int]) -> list[int]:
+def find_smallest(nums: list[int]) -> int:
     """
-    >>> move_smallest_to_front([7, 5, 2, 9])
-    [2, 5, 7, 9]
-    >>> move_smallest_to_front([8, 3, 5, 1])
-    [1, 3, 5, 8]
-    >>> move_smallest_to_front([3, 2, 1])
-    [1, 2, 3]
-    >>> move_smallest_to_front([])
-    []
+    >>> find_smallest([7, 5, 2, 9])
+    2
+    >>> find_smallest([8, 3, 5, 1])
+    1
+    >>> find_smallest([-4, -8, 3])
+    -8
+    >>> find_smallest([6])
+    6
     """
-    
+    klr
