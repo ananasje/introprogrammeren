@@ -11,14 +11,10 @@ def merge_lists(a: list[int], b: list[int]) -> list[int]:
     """
     
     nieuwelst = []
-    for i in range(len(a)):
-        for j in range(len(b)):
-            if a[i] < b[j]:
-                nieuwelst.append(a[i])
-            
-            else:
-                nieuwelst.append(b[j])
-    
+    i = 0
+j = 0
+
+while i < len(a) and j < len(b):
     return nieuwelst
     
     
