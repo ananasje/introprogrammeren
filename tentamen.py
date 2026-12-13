@@ -12,7 +12,8 @@ def duplicate_values(nums: list[int]) -> list[int]:
     [7, 3]
     """
     
-    
+    nieuwelst = []
+    for i in 
     
     
     
