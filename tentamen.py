@@ -14,4 +14,7 @@ def rotate(nums: list[int]) -> list[int]:
     """
     
     nieuwelst = []
-    for i in range (len(nums))
+    for i in range (len(nums)):
+        nieuwelst += -i
+    
+    return nieuwelst
