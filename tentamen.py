@@ -4,6 +4,8 @@ def chunk(nums: list[int], size: int) -> list[list[int]]:
     [[1, 2], [3, 4], [5, 6]]
     >>> chunk([1, 2, 3, 4, 5], 2)
     [[1, 2], [3, 4], [5]]
+    >>> chunk([1, 2, 3, 4, 5], 2)
+    [[1, 2], [3, 4], [5]]
     """
     groep = []
     lijst = []
