@@ -11,8 +11,7 @@ def encrypt(s: str) -> str:
     """
     alfabet = "abcdefghijklmnopqrstuvwxyz"
     omgekeerd = "zyxwvutsrqponmlkjihgfedcba"
-    nieuwestr = ""
-    positie = alfabet.index(s[i])
+    nieuwestr = """
     for i in range (len(s)):
         if s[i] in alfabet:
             positie in omgekeerd
