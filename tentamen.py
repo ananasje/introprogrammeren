@@ -1,19 +1,10 @@
-def is_strictly_increasing(nums: list[int]) -> bool:
+def chunk(nums: list[int], size: int) -> list[list[int]]:
     """
-    >>> is_strictly_increasing([1, 3, 5, 8])
-    True
-    >>> is_strictly_increasing([1, 3, 3, 8])
-    False
-    >>> is_strictly_increasing([5, 4, 3])
-    False
-    >>> is_strictly_increasing([])
-    True
-    >>> is_strictly_increasing([7])
-    True
+    >>> chunk([4, 7, 1, 9, 2, 6, 8], 3)
+    [[4, 7, 1], [9, 2, 6], [8]]
+    >>> chunk([5, 6], 1)
+    [[5], [6]]
+    >>> chunk([], 2)
+    []
     """
     
-    for i in range(len(nums)-1):
-        if nums[i] >= nums[i+1]:
-            return False
-        
-    return True
