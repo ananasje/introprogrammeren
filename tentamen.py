@@ -17,8 +17,7 @@ def interleave(a: list[int], b: list[int]) -> list[int]:
     """
     
     nieuwelst = []
-    for i in a:
-        for j in b:
+    for i in a and j in b:
             nieuwelst.append(i)
             
     
