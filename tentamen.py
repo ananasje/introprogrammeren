@@ -12,4 +12,7 @@ def find_smallest(nums: list[int]) -> int:
     kleinste = nums[0]
     
     for i in range (len(nums)):
-        if i 
+        if nums[i] < kleinste:
+            kleinste = nums[i]
+        
+        return[i]
