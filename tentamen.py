@@ -9,6 +9,6 @@ def merge_sorted(a: list[int], b: list[int]) -> list[int]:
     >>> merge_sorted([1, 3, 5], [])
     [1, 3, 5]
     """
-    nieuwelst 
+    nieuwelst = []
     for i in range(len(a)) and j in range(len(b)):
         
