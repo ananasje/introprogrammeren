@@ -15,4 +15,4 @@ def encrypt(s: str) -> str:
     for i in range (len(s)):
         if s[i] in alfabet:
             alphabet[i] = omgekeerd[i]
-            
+            nieuwestr += 
