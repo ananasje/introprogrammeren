@@ -13,4 +13,4 @@ def merge_sorted(a: list[int], b: list[int]) -> list[int]:
     i = 0
     j = 0
     while i < len(a) and j < len(b):
-        
+        for i 
