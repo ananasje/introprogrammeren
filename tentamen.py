@@ -12,5 +12,4 @@ def is_strictly_increasing(nums: list[int]) -> bool:
     True
     """
     
-    hjhjhj
     
