@@ -1,4 +1,4 @@
-def
+def rotate(nums: list[int]) -> list[int]:
     """
     >>> rotate([1, 2, 3, 4])
     [4, 1, 2, 3]
