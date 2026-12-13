@@ -1,13 +1,13 @@
 def interleave(a: list[int], b: list[int]) -> list[int]:
     """
     >>> interleave([10, 30, 50], [20, 40])
-[10, 20, 30, 40, 50]
+    [10, 20, 30, 40, 50]
 
->>> interleave([1], [7, 8, 9])
-[1, 7, 8, 9]
+    >>> interleave([1], [7, 8, 9])
+    [1, 7, 8, 9]
 
->>> interleave([1, 2], [3, 4])
-[1, 3, 2, 4]
+    >>> interleave([1, 2], [3, 4])
+    [1, 3, 2, 4]
 
 >>> interleave([], [])
 []
