@@ -15,7 +15,8 @@ def is_strictly_increasing(nums: list[int]) -> bool:
     for i in range(len(nums)-1):
         if nums[i] < nums[i+1]:
             return True
-            return True
         else:
             return False
+    
+    return True
     
