@@ -1,4 +1,4 @@
-vdef duplicate_values(nums: list[int]) -> list[int]:
+def duplicate_values(nums: list[int]) -> list[int]:
     """
     >>> duplicate_values([4, 2, 4, 3, 2, 2])
     [4, 2]
@@ -10,4 +10,6 @@ vdef duplicate_values(nums: list[int]) -> list[int]:
     []
     >>> duplicate_values([7, 3, 7, 3, 9])
     [7, 3]
-    ""
+    """
+    
+    
