@@ -18,7 +18,9 @@ def duplicate_values(nums: list[int]) -> list[int]:
         for j in range(i +1, len(nums)):
             if nums[i] == nums[j]:
                 if nums[i] not in zakje:
-                nieuwelst.append(nums[i])
+                    nieuwelst.append(nums[i])
+                else:
+                    nieuwelst.append
     
     return nieuwelst
     
