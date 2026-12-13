@@ -1,18 +1,24 @@
-def rotate_left(nums: list[int]) -> list[int]:
+def is_strictly_increasing(nums: list[int]) -> bool:
     """
-    >>> rotate_left([1, 2, 3, 4])
-    [2, 3, 4, 1]
-    >>> rotate_left([8, 9])
-    [9, 8]
-    >>> rotate_left([5])
-    [5]
-    >>> rotate_left([])
-    []
+    >>> is_strictly_increasing([1, 3, 5, 8])
+    True
+    >>> is_strictly_increasing([1, 3, 3, 8])
+    False
+    >>> is_strictly_increasing([5, 4, 3])
+    False
+    >>> is_strictly_increasing([])
+    True
+    >>> is_strictly_increasing([7])
+    True
     """
-    nieuwelst = []
     
-    for i in range(1, len(nums)):
-        nieuwelst.append(nums[i])
+    for i in range(len(nums)-1):
+        if nums[i] < nums[i+1]:
+            return True
+            
+        if len(nums[i]) <= 1
+            
+            return True
+        else:
+            return False
     
-    nieuwelst.append(nums[])
-    return nieuwelst
