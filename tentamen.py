@@ -20,7 +20,5 @@ def rotate(nums: list[int]) -> list[int]:
         
         if len(nums) > 0
             nieuwelst.append(nums[i])
-        else:
-            nieuwelst.append(nums[i])
-            
+        
     return nieuwelst
