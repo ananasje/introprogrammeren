@@ -15,7 +15,6 @@ def encrypt(s: str) -> str:
     for i in range (len(s)):
         if s[i] in alfabet:
             positie = alfabet.index(s[i])
-            om
             nieuwestr += omgekeerd[i]
     
     return nieuwestr
