@@ -13,6 +13,7 @@ def common_elements(a: list[int], b: list[int]) -> list[int]:
     [2, 4, 6]
     """
     
-    
+    for i in range(len(a)):
+        for j in range(1)
     
     
