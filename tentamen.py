@@ -12,4 +12,4 @@ def smallest_index(nums: list[int]) -> int:
     
     for i in range(len(nums) -1):
         if nums[i] < nums[i + 1]
-        kleinstegetal = nums[i]
+        kleinstegetal = i
