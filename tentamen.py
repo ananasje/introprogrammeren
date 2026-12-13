@@ -4,4 +4,5 @@ def chunk(nums: list[int], size: int) -> list[list[int]]:
     [[1, 2], [3, 4], [5, 6]]
     """
     
-    for i in range(len(nums))
+    for i in range(len(nums)):
+        if i < 
