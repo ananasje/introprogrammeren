@@ -11,6 +11,7 @@ def chunk(nums: list[int], size: int) -> list[list[int]]:
     zakje = []
     
     for i in range(len(nums)):
+        
         zakje.append(nums)
         
         
