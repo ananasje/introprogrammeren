@@ -1,23 +1,11 @@
-def chunk(nums: list[int], size: int) -> list[list[int]]:
+def merge_sorted(a: list[int], b: list[int]) -> list[int]:
     """
-    >>> chunk([4, 7, 1, 9, 2, 6, 8], 3)
-    [[4, 7, 1], [9, 2, 6], [8]]
-    >>> chunk([5, 6], 1)
-    [[5], [6]]
-    >>> chunk([], 2)
-    []
+    >>> merge_sorted([1, 4, 7], [2, 3, 8])
+    [1, 2, 3, 4, 7, 8]
+    >>> merge_sorted([1, 2, 2], [2, 2, 3])
+    [1, 2, 2, 2, 2, 3]
+    >>> merge_sorted([], [3, 5])
+    [3, 5]
+    >>> merge_sorted([1, 3, 5], [])
+    [1, 3, 5]
     """
-    nieuwelst = []
-    zakje = []
-    
-    for i in range(len(nums)):
-        zakje.append(nums[i])
-            
-        if len(zakje) == size :
-            nieuwelst.append(zakje)
-            zakje = []
-    if len(zakje) != 0:
-        nieuwelst.append(zakje)
-            
-    return nieuwelst
-        
