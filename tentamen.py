@@ -10,6 +10,7 @@ def merge_sorted(a: list[int], b: list[int]) -> list[int]:
     [1, 3, 5]
     """
     nieuwelst = []
+    
     for i in range(len(a)):
         if a[i] < b[j]:
             nieuwelst.append(a[i])
