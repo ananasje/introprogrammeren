@@ -11,7 +11,8 @@ def rotate_left(nums: list[int]) -> list[int]:
     """
     nieuwelst = []
     
-    for i in range(1, len(nums)):
+    if len(nums) > 0:
+        for i in range(1, len(nums)):
         nieuwelst.append(nums[i])
         
     
