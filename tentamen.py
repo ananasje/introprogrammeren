@@ -50,5 +50,5 @@ def interleave(a: list[int], b: list[int]) -> list[int]:
     for i in range(grens, len(b)):
         nieuwelst.append(b[i])
     
-  
+    return nieuwelst
     
