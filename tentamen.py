@@ -16,5 +16,5 @@ def chunk(nums: list[int], size: int) -> list[list[int]]:
             lijst.append(groep)
             groep = []
     if len(groep) < size:   
-    groep.append(num)
+        groep.append(num)
     return lijst
