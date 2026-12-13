@@ -13,5 +13,5 @@ def is_sorted(nums: list[int]) -> bool:
     """
     
     for i in range(len(nums)):
-        if nums[i + 1] == nums[i]
+        if nums[i + 1] == nums[i] +1
     
