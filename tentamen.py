@@ -32,6 +32,7 @@ def interleave(a: list[int], b: list[int]) -> list[int]:
     >>> interleave([], [])
     []
     """
+    nieuwelst = []
     
     if len(a) < len(b):
         grens = len(a)
