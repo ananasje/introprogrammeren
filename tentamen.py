@@ -1,23 +1,15 @@
-def common_elements(a: list[int], b: list[int]) -> list[int]:
+def merge_descending(a: list[int], b: list[int]) -> list[int]:
     """
-    >>> common_elements([1, 3, 5, 8], [2, 3, 5, 7, 8])
-    [3, 5, 8]
+    >>> merge_descending([1, 4, 7], [2, 3, 8])
+    [8, 7, 4, 3, 2, 1]
 
-    >>> common_elements([1, 2, 4], [3, 5, 6])
-    []
+    >>> merge_descending([1, 3, 5], [2, 4, 6])
+    [6, 5, 4, 3, 2, 1]
 
-    >>> common_elements([], [1, 2])
-    []
+    >>> merge_descending([], [2, 4])
+    [4, 2]
 
-    >>> common_elements([2, 4, 6], [2, 4, 6])
-    [2, 4, 6]
+    >>> merge_descending([5, 5], [5, 6])
+    [6, 5, 5, 5]
     """
-    nieuwelst = []
-    for i in range(len(a)):
-        for j in range(len(b)):
-            if a[i] == b[j]:
-                if a[i] not in nieuwelst:
-                    nieuwelst.append(a[i])
-    return nieuwelst
-    
     
