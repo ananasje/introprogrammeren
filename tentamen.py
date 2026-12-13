@@ -10,6 +10,6 @@ def merge_lists(a: list[int], b: list[int]) -> list[int]:
     [2, 4]
     """
     
-    
+    nieuwelst =[]
     
     
