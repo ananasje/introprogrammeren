@@ -9,4 +9,4 @@ def smallest_index(nums: list[int]) -> int:
     >>> smallest_index([])
     -1
     """
-    for i in range
+    for i in range(len(nums))
