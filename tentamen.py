@@ -9,4 +9,4 @@ def rotate_left(nums: list[int]) -> list[int]:
     >>> rotate_left([])
     []
     """
-    for i in range(len(nums))
+    for i in range(1,len(nums))
