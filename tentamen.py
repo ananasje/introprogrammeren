@@ -15,6 +15,6 @@ def move_largest_to_end(nums: list[int]) -> list[int]:
         grootsteindex = 0
         if nums[i] > grootste:
             grootste = nums[i]
-            grootsteindex = 0
+            grootsteindex = i
             
         
