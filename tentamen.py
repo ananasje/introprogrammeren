@@ -10,4 +10,4 @@ def has_prefix(s: str, prefix: str) -> bool:
     True
     """
     
-    for i in range()
+    for i in range(s)
