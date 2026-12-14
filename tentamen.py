@@ -9,7 +9,8 @@ def has_prefix(s: str, prefix: str) -> bool:
     >>> has_prefix("hello", "")
     True
     """
-    
+    if len(prefix) > len(s):
+        return False
     for i in range(len(prefix)):
         if s[i] != prefix[i]:
             return False
