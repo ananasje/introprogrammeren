@@ -9,11 +9,12 @@ def most_vowely_word(words: list[str]) -> str:
     >>> most_vowely_word([])
     ''
     """
-    teller = 0
+    
     nieuwestr= ""
     grootste = 0
     klinker = "AEIOUaieou"
     for word in words:
+        teller = 0
         for i in word:
             if i in klinker:
                 teller += 1
