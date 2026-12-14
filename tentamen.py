@@ -11,9 +11,11 @@ def largest_index(nums: list[int]) -> int:
     """
     grootste = 0
     
+    if len(nums) < 1
     for i in range(len(nums)):
         grootste = 0
         for j in range(len(nums)):
             if nums[i] < nums[j]:
                 grootste = j
-        return grootste
+    
+    return grootste
