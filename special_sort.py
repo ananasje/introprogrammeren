@@ -10,4 +10,5 @@ def largest_index(nums: list[int]) -> int:
     -1
     """
     
-    for i in range(len(nums))
+    for i in range(len(nums)):
+        
