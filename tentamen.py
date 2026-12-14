@@ -1,21 +1,11 @@
-def find_smallest_index(nums: list[int]) -> int:
+def move_smallest_to_front(nums: list[int]) -> list[int]:
     """
-    >>> find_smallest_index([7, 5, 9, 2])
-    3
-    >>> find_smallest_index([8, 1, 5, 9])
-    1
-    >>> find_smallest_index([-4, -8, 3])
-    1
-    >>> find_smallest_index([6])
-    0
+    >>> move_smallest_to_front([7, 5, 9, 2])
+    [2, 5, 9, 7]
+    >>> move_smallest_to_front([8, 1, 5, 9])
+    [1, 8, 5, 9]
+    >>> move_smallest_to_front([4, 3, 2])
+    [2, 3, 4]
+    >>> move_smallest_to_front([6])
+    [6]
     """
-    
-    kleinsteindex = 0
-    
-    kleinste = nums[0]
-    for i in range(len(nums)):
-        if nums[i] < kleinste:
-            kleinsteindex = i
-            kleinste = nums[i]
-    
-    return kleinsteindex
