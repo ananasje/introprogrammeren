@@ -10,4 +10,5 @@ def selection_sort(nums: list[int]) -> list[int]:
     []
     """
     
-    for i in range(len(nums))
+    for i in range(len(nums)):
+        
