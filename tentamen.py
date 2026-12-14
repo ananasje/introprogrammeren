@@ -14,5 +14,8 @@ def most_vowely_word(words: list[str]) -> str:
     klinker = "AEIOUaieou"
     for word in words:
         for i in word:
-            if i in klinker
+            if i in klinker:
+                teller += 1
+        
+        if teller > 
         
