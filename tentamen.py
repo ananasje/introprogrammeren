@@ -14,5 +14,5 @@ def select_palindromes(strs: list[str]) -> list[str]:
     for word in s:
         ispalindroom = False
         for i in range(len(word)):
-            if word[i] =
+            if word[i] = word[]
     
