@@ -19,4 +19,5 @@ def selection_sort_descending(nums: list[int]) -> list[int]:
                 grootsteindex = j
         
         nums[i], nums[grootsteindex] = nums[grootsteindex], nums[i]
-        
+    
+    return nums
