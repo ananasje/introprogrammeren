@@ -20,4 +20,4 @@ def selection_sort(nums: list[int]) -> list[int]:
                 
     nums[i] , kleinste[i] = kleinste[i], nums[i]
     
-    return 
+    return nums
