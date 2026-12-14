@@ -1,23 +1,12 @@
-def select_palindromes(strs: list[str]) -> list[str]:
+def most_vowely_word(words: list[str]) -> str:
     """
-    >>> select_palindromes(["lepel", "spoon", "ada", "Raar"])
-    ['lepel', 'ada']
-    >>> select_palindromes(["naruto", "hxh", "bleach"])
-    ['hxh']
-    >>> select_palindromes([""])
-    ['']
-    >>> select_palindromes(["abba", "ABBA", " AbBa"])
-    ['abba', 'ABBA']
+    >>> most_vowely_word(["appel", "banaan", "peer"])
+    'banaan'
+    >>> most_vowely_word(["auto", "idee", "boot"])
+    'idee'
+    >>> most_vowely_word(["kat", "hond"])
+    'hond'
+    >>> most_vowely_word([])
+    ''
     """
-    nieuwlst = []
     
-    for word in strs:
-        ispalindroom = True
-        for i in range(len(word)):
-            if word[i] != word[-1 - i]:
-                ispalindroom = False
-                
-        if ispalindroom == True:
-            nieuwlst.append(word)
-    
-    return nieuwlst
