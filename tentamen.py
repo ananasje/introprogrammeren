@@ -18,4 +18,4 @@ def move_smallest_to_front(nums: list[int]) -> list[int]:
             kleinsteindex = i
             kleinste = nums[i]
     
-    return kleinsteindex
+    return nums
