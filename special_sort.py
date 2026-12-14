@@ -9,6 +9,7 @@ def largest_index(nums: list[int]) -> int:
     >>> largest_index([])
     -1
     """
+    grootste = 0
     
     for i in range(len(nums)):
-        for j in range(len(nums))
+        for j in range(i+1, len(nums))
