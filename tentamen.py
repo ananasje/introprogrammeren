@@ -11,4 +11,4 @@ def has_prefix(s: str, prefix: str) -> bool:
     """
     
     for i in range(s):
-        if s[i] == 
+        if s[i] == prefix[i]
