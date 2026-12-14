@@ -29,4 +29,6 @@ def select_palindromes(strs: list[str]) -> list[str]:
     """
     for word in strs:
         if select_palindromes(strs) == True:
-            return strs
+            return word
+    
+    return 
