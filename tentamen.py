@@ -9,7 +9,8 @@ def largest_index(nums: list[int]) -> int:
     >>> largest_index([])
     -1
     """
-    
+    if len(nums) < 1:
+        return -1
     grootsteindex = 0
     grootste = nums[0]
         
