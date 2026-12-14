@@ -14,7 +14,7 @@ def selection_sort_descending(nums: list[int]) -> list[int]:
         grootste = nums[i]
         grootsteindex = i
         for j in range(i + 1, len(nums)):
-            if nums[i] > grootste:
+            if nums[j] > grootste:
                 grootse = nums[j]
                 grootsteindex = j
             
