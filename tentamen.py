@@ -10,4 +10,6 @@ def most_vowely_word(words: list[str]) -> str:
     ''
     """
     teller = 0
-    nieuwestr= 
+    nieuwestr= ""
+    
+    
