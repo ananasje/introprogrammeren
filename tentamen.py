@@ -9,7 +9,7 @@ def remove_prefix(s: str, prefix: str) -> str:
     >>> remove_prefix("hello", "")
     'hello'
     """
-    nieuwestr = 
+    nieuwestr = ""
     
     for i in range(len(s)):
-        if s[i]
+        if s[i] 
