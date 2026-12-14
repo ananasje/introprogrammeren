@@ -10,6 +10,6 @@ def select_palindromes(strs: list[str]) -> list[str]:
     ['abba', 'ABBA']
     """
     ispalindroom = True
-    
+    nieuwlst =[]
     
     
