@@ -15,4 +15,4 @@ def selection_sort_descending(nums: list[int]) -> list[int]:
         grootsteindex = 0
         for j in range(i+1, len(nums)):
             if nums[i] > nums[j]:
-                
+                grootse =
