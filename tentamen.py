@@ -18,5 +18,6 @@ def most_vowely_word(words: list[str]) -> str:
             if i in klinker:
                 teller += 1
         
-        if teller > grootste 
+        if teller > grootste:
+            
         
