@@ -10,4 +10,5 @@ def move_largest_to_end(nums: list[int]) -> list[int]:
     []
     """
     
-    for i in range(len(nums))
+    for i in range(len(nums)):
+        
