@@ -13,3 +13,4 @@ def has_prefix(s: str, prefix: str) -> bool:
     for i in range(len(prefix)):
         if s[i] != prefix[i]:
             return False
+        en(prefix) > len(s)
