@@ -11,4 +11,7 @@ def selection_sort(nums: list[int]) -> list[int]:
     """
     
     for i in range(len(nums)):
+        kleinste = nums[i]
+        kleinsteindex = i
+        
         
