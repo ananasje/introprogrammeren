@@ -9,7 +9,8 @@ def selection_sort_descending(nums: list[int]) -> list[int]:
     >>> selection_sort_descending([])
     []
     """
-    
+    grootste = nums[0]
+    grootsteindex = 0
     for i in range(len(nums)):
         grootste = nums[0]
         grootsteindex = 0
