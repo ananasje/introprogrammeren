@@ -10,7 +10,7 @@ def is_palindrome(s: str) -> bool:
     True
     """
     
-    for i range (len(s)):
+    for i in range (len(s)):
         if s[i] != s[-1 - i]:
             return False
     
