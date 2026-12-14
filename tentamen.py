@@ -9,7 +9,9 @@ def move_largest_to_end(nums: list[int]) -> list[int]:
     >>> move_largest_to_end([])
     []
     """
-    if len(nums)
+    if len(nums) < 1:
+        return nums
+        
     grootste = nums[0]
     grootsteindex = 0
     
