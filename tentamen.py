@@ -31,7 +31,7 @@ def select_palindromes(strs: list[str]) -> list[str]:
     
     for s in strs:
         if select_palindromes(s) == True:
-            return word
+            nieuwelst.append(s)
     
     
     
