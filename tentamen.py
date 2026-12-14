@@ -16,8 +16,7 @@ def sort_by_length(words: list[str]) -> list[str]:
                 words[i], words[j]= words[j], words[i]
                 
             elif len(words[i]) == len(words[j]):
-                for teken in words:
-                    if teken[0]
+                
     return words
             
             
