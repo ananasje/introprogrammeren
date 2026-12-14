@@ -9,3 +9,5 @@ def move_smallest_to_front(nums: list[int]) -> list[int]:
     >>> move_smallest_to_front([6])
     [6]
     """
+    
+    
