@@ -34,4 +34,6 @@ def select_palindromes(strs: list[str]) -> list[str]:
             nieuwelst.append(s)
     
     
+    return nieuwelst
+    
     
