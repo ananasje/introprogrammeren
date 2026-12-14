@@ -10,9 +10,9 @@ def select_palindromes(strs: list[str]) -> list[str]:
     ['abba', 'ABBA']
     """
     nieuwlst = []
-    ispalindroom = False
+    
     for word in strs:
-        
+        ispalindroom = False
         for i in range(len(word)):
             if word[i] == word[-1 - i]:
                 ispalindroom = True
