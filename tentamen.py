@@ -9,4 +9,5 @@ def sort_by_length(words: list[str]) -> list[str]:
     >>> sort_by_length([])
     []
     """
-    for i in range(len(words))
+    for i in range(len(words)):
+        for j in 
