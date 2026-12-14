@@ -1,18 +1,13 @@
-def has_prefix(s: str, prefix: str) -> bool:
+def remove_prefix(s: str, prefix: str) -> str:
     """
-    >>> has_prefix("unhappy", "un")
-    True
-    >>> has_prefix("banana", "ana")
-    False
-    >>> has_prefix("hi", "hello")
-    False
-    >>> has_prefix("hello", "")
-    True
+    >>> remove_prefix("unhappy", "un")
+    'happy'
+    >>> remove_prefix("banana", "ana")
+    'banana'
+    >>> remove_prefix("hello", "hello")
+    ''
+    >>> remove_prefix("hello", "")
+    'hello'
     """
-    if len(prefix) > len(s):
-        return False
-        
-    for i in range(len(prefix)):
-        if s[i] != prefix[i]:
-            return False
+    
     
