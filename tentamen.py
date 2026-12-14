@@ -18,4 +18,4 @@ def selection_sort_descending(nums: list[int]) -> list[int]:
                 grootse = nums[j]
                 grootsteindex = j
         
-        g
+        nums[i]
