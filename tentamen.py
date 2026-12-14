@@ -21,4 +21,4 @@ def largest_index(nums: list[int]) -> int:
             grootste = nums[i]
             grootsteindex = i
             
-    return grootste
+    return grootsteindex
