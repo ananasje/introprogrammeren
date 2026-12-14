@@ -29,4 +29,4 @@ def select_palindromes(strs: list[str]) -> list[str]:
     """
     
     if select_palindromes(strs) == True:
-        for 
+        return
