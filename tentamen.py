@@ -14,6 +14,6 @@ def select_palindromes(strs: list[str]) -> list[str]:
     
     for word in s:
         for teken in word:
-            if teken 
+            if teken
     
     
