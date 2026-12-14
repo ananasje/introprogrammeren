@@ -15,7 +15,7 @@ def sort_by_length(words: list[str]) -> list[str]:
                 words[i], words[j]= words[j], words[i]
                 
             if len(words[i]) == len(words[j]):
-                if 
+                if words
     return words
             
             
