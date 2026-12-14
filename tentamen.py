@@ -29,7 +29,7 @@ def select_palindromes(strs: list[str]) -> list[str]:
     """
     nieuwelst = []
     for s in strs:
-        if select_palindromes(word) == True:
+        if select_palindromes(s) == True:
             return word
     
     
