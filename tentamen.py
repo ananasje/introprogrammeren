@@ -16,6 +16,7 @@ def select_palindromes(strs: list[str]) -> list[str]:
         for i in range(len(word)):
             if word[i] == word[-1 - i]:
                 ispalindroom = True
+                
     if ispalindroom == True:
         nieuwlst.append(word)
     
