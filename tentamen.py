@@ -10,4 +10,4 @@ def remove_prefix(s: str, prefix: str) -> str:
     'hello'
     """
     
-    for 
+    for i in range(len(prefix))
