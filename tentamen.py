@@ -11,5 +11,5 @@ def move_largest_to_end(nums: list[int]) -> list[int]:
     """
     
     for i in range(len(nums)):
-        grootste = 0
-        groo
+        grootste = nums[0]
+        grootsteindex = 0
