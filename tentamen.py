@@ -9,6 +9,7 @@ def select_palindromes(strs: list[str]) -> list[str]:
     >>> select_palindromes(["abba", "ABBA", " AbBa"])
     ['abba', 'ABBA']
     """
-    ispalindroom = 
+    ispalindroom = True
+    
     
     
