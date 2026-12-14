@@ -9,4 +9,4 @@ def special_sort(nums: list[int]) -> list[int]:
     >>> special_sort([])
     []
     """
-    for i in 
+    for i in range(len(n))
