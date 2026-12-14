@@ -28,4 +28,5 @@ def select_palindromes(strs: list[str]) -> list[str]:
     ['abba', 'ABBA']
     """
     
-    if select_palindromes(strs) == True
+    if select_palindromes(strs) == True:
+        for 
