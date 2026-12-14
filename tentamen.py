@@ -18,6 +18,6 @@ def selection_sort(nums: list[int]) -> list[int]:
                 kleinste = nums[j]
                 kleinsteindex = j
                 
-    nums[i] , kleinste = kleinste, nums[i]
+        nums[i] , kleinste = kleinste, nums[i]
     
     return nums
