@@ -28,6 +28,7 @@ def select_palindromes(strs: list[str]) -> list[str]:
     ['abba', 'ABBA']
     """
     nieuwelst = []
+    
     for s in strs:
         if select_palindromes(s) == True:
             return word
