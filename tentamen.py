@@ -30,7 +30,7 @@ def select_palindromes(strs: list[str]) -> list[str]:
     nieuwelst = []
     
     for s in strs:
-        if select_palindromes(s) == True:
+        if is_palindrome(s) == True:
             nieuwelst.append(s)
     
     
