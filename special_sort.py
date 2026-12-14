@@ -9,3 +9,4 @@ def special_sort(nums: list[int]) -> list[int]:
     >>> special_sort([])
     []
     """
+    
