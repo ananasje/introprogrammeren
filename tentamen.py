@@ -1,23 +1,11 @@
-def selection_sort_descending(nums: list[int]) -> list[int]:
+def sort_by_length(words: list[str]) -> list[str]:
     """
-    >>> selection_sort_descending([7, 9, 5, 2])
-    [9, 7, 5, 2]
-    >>> selection_sort_descending([3, 8, 3, 5])
-    [8, 5, 3, 3]
-    >>> selection_sort_descending([-4, -1, -8, 2])
-    [2, -1, -4, -8]
-    >>> selection_sort_descending([])
+    >>> sort_by_length(["appel", "ei", "peer", "kat"])
+    ['ei', 'kat', 'peer', 'appel']
+    >>> sort_by_length(["bbb", "aaa", "cc", "d"])
+    ['d', 'cc', 'aaa', 'bbb']
+    >>> sort_by_length(["zebra", "aap", "beer", "kat"])
+    ['aap', 'kat', 'beer', 'zebra']
+    >>> sort_by_length([])
     []
     """
-    
-    for i in range(len(nums)):
-        grootste = nums[i]
-        grootsteindex = i
-        for j in range(i + 1, len(nums)):
-            if nums[j] > grootste:
-                grootste = nums[j]
-                grootsteindex = j
-            
-        nums[i], nums[grootsteindex] = nums[grootsteindex], nums[i]
-    
-    return nums
