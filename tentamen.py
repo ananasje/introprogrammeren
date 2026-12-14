@@ -16,5 +16,4 @@ def largest_index(nums: list[int]) -> int:
         for j in range(len(nums)):
             if nums[i] < nums[j]:
                 grootste = j
-    
-    return grootste
+        return grootste
