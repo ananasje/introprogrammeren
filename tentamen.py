@@ -1,25 +1,13 @@
-def largest_index(nums: list[int]) -> int:
+def move_largest_to_end(nums: list[int]) -> list[int]:
     """
-    >>> largest_index([4, 9, 2, 7])
-    1
-    >>> largest_index([-8, -2, -5])
-    1
-    >>> largest_index([7, 3, 7])
-    0
-    >>> largest_index([])
-    -1
+    >>> move_largest_to_end([9, 3, 5, 2])
+    [2, 3, 5, 9]
+    >>> move_largest_to_end([4, 8, 2, 6])
+    [4, 6, 2, 8]
+    >>> move_largest_to_end([1, 2, 3])
+    [1, 2, 3]
+    >>> move_largest_to_end([])
+    []
     """
-    if len(nums) < 1:
-        return -1
-    grootsteindex = 0
-    grootste = nums[0]
-        
     
-        
-    for i in range(len(nums)):
-        if nums[i] > grootste:
-            grootsteindex = i
-            grootste = nums[i]
-            
-            
-    return grootsteindex
+    
