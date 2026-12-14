@@ -11,7 +11,7 @@ def select_palindromes(strs: list[str]) -> list[str]:
     """
     nieuwlst = []
     
-    for word in s:
+    for word in strs:
         ispalindroom = False
         for i in range(len(word)):
             if word[i] == word[-1 - i]:
