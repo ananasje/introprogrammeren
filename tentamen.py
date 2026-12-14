@@ -10,3 +10,4 @@ def selection_sort_descending(nums: list[int]) -> list[int]:
     []
     """
     
+    for i in range(len(nums))
