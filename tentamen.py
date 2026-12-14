@@ -19,3 +19,4 @@ def select_palindromes(strs: list[str]) -> list[str]:
         if ispalindroom == True:
             nieuwlst.append(word)
     
+    return nieuwlst
