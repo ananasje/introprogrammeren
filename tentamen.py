@@ -10,4 +10,12 @@ def move_smallest_to_front(nums: list[int]) -> list[int]:
     [6]
     """
     
+    kleinsteindex = 0
     
+    kleinste = nums[0]
+    for i in range(len(nums)):
+        if nums[i] < kleinste:
+            kleinsteindex = i
+            kleinste = nums[i]
+    
+    return kleinsteindex
