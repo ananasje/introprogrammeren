@@ -1,0 +1,13 @@
+def is_palindrome(s: str) -> bool:
+    """
+    >>> is_palindrome("lepel")
+    True
+    >>> is_palindrome("appel")
+    False
+    >>> is_palindrome("abba")
+    True
+    >>> is_palindrome("")
+    True
+    """
+    
+    for i
