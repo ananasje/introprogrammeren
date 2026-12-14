@@ -9,4 +9,6 @@ def special_sort(nums: list[int]) -> list[int]:
     >>> special_sort([])
     []
     """
-    for i in range(len(nums))
+    for i in range(len(nums)):
+        for j in range(len(nums)):
+            if nums[i] < nums
