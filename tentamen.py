@@ -19,7 +19,7 @@ def remove_suffix(s: str, suffix: str) -> str:
                 heeftsuffix = False
         if heeftsuffix == False:
             return s
-        
+    
     for i in range(start):
         if heeftsuffix == True:
             nieuwstr += s[i]
