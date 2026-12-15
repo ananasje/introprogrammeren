@@ -9,3 +9,5 @@ def remove_suffix(s: str, suffix: str) -> str:
     >>> remove_suffix("python", "")
     'python'
     """
+    
+    
