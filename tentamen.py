@@ -1,18 +1,12 @@
-def alternate_case(s: str) -> str:
+def interleave_strings(a: str, b: str) -> str:
     """
-    >>> alternate_case("python")
-    'PyThOn'
-    >>> alternate_case("HELLO")
-    'HeLlO'
-    >>> alternate_case("a")
-    'A'
-    >>> alternate_case("")
-    ''
+    >>> interleave_strings("abc", "XYZ12")
+    'aXbYcZ12'
+    >>> interleave_strings("hello", "AB")
+    'hAeBllo'
+    >>> interleave_strings("", "abc")
+    'abc'
+    >>> interleave_strings("123", "abc")
+    '1a2b3c'
     """
-    nieuwestr = ""
-    for i in range(len(s)):
-        if i % 2 == 0:
-            nieuwestr += s[i].upper()
-        else:
-            nieuwestr += s[i].lower()
-    return nieuwestr
+    
