@@ -14,4 +14,4 @@ def column_strings(strs: list[str]) -> list[str]:
     nieuwelst = []
     for word in strs:
         if len(word) > grootste:
-            
+            grootste = len(word)
