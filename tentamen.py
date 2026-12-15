@@ -15,4 +15,4 @@ def zip_strings(strs: list[str]) -> str:
         while i < len(word):
             nieuwestr += word[i]
             i += 1
-            
+    return nieuwestr
