@@ -17,4 +17,5 @@ def zip_strings(strs: list[str]) -> str:
             nieuwestr += word[i]
             
         i += 1
+        
     return nieuwestr
