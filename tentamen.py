@@ -12,4 +12,6 @@ def select_mixed_case(words: list[str]) -> list[object]:
     
     teller = 0
     
-    for i in range(words)
+    for word in words:
+        for teken in words:
+            if teken.isupper()
