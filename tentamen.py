@@ -13,7 +13,7 @@ def count_digits(n: int) -> int:
     i = 0
     teller = 0
     while n > 0:
-        n = n
+        n = n // 10
             teller += 1
         i += 1
             
