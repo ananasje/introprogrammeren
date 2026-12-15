@@ -13,6 +13,8 @@ def select_mixed_case(words: list[str]) -> list[object]:
     
     nieuwelst = []
     for word in words:
+        kteller = 0
+    gteller = 0
         for teken in words:
             if teken.isupper():
                 kteller += 1
