@@ -1,30 +1,14 @@
-def column_strings(strs: list[str]) -> list[str]:
+def count_digits(n: int) -> int:
     """
-    >>> column_strings(["abc", "de", "f"])
-    ['adf', 'be', 'c']
-    >>> column_strings(["abcd", "xy"])
-    ['ax', 'by', 'c', 'd']
-    >>> column_strings(["", "ab", ""])
-    ['a', 'b']
-    >>> column_strings([])
-    []
+    >>> count_digits(12345)
+    5
+    >>> count_digits(8)
+    1
+    >>> count_digits(1000)
+    4
+    >>> count_digits(0)
+    1
     """
-    
-    nieuwestr = ""
-    nieuwelst = []
-    grootste =  0
-    for word in strs:
-        if len(word) > grootste:
-            grootste = len(word)
-    for i in range(grootste):
-        for word in strs:
-            if i < len(word):
-                nieuwestr += word[i]
-            
-        nieuwelst.append(nieuwestr)
-        nieuwestr = ""
-        
-    return nieuwelst
     
     
     
