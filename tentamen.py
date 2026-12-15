@@ -14,6 +14,7 @@ def count_digits(n: int) -> int:
     while i < len(n):
         if n[i].isdigit():
             teller += 1
+        i += 1
             
     return teller
     
