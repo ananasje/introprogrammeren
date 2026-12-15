@@ -21,5 +21,5 @@ def select_matching_ends(words: list[str]) -> list[str]:
                 
         if heeftzelfde == True:
             nieuwelt.append(word)
-    s
+    
     return nieuwelst
