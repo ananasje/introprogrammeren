@@ -17,4 +17,4 @@ def count_until_limit(nums: list[int], limit: int) -> int:
     while i > len(nums):
         totaal += nums[i]
         
-        if totaal > 
+        if totaal >= l
