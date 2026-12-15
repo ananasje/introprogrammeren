@@ -14,7 +14,8 @@ def select_matching_ends(words: list[str]) -> list[str]:
     heeftzelfde = True
     if len(words) < 1:
         return words
-        
+    
+    if len(w)
     for word in words:
         if word[0] == word[-1]:
                 nieuwelst.append(word)
