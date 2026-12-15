@@ -20,6 +20,7 @@ def digit_sum_steps(n: int) -> int:
             totaal += n % 10
             n = n // 10
             
+        n = totaal
             teller += 1
         
     return teller
