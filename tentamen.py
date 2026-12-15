@@ -10,4 +10,4 @@ def longest_word_length(s: str) -> int:
     0
     """
     
-    for i in 
+    for word in 
