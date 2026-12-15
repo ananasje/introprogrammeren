@@ -9,5 +9,7 @@ def zip_strings(strs: list[str]) -> str:
     >>> zip_strings([])
     ''
     """
-        
-    for 
+    i = 0
+    j = 0
+    
+    while i 
