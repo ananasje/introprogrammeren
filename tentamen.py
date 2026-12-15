@@ -9,5 +9,6 @@ def interleave_strings(a: str, b: str) -> str:
     >>> interleave_strings("123", "abc")
     '1a2b3c'
     """
-    
-    for i in range(len(a)) 
+    i = 0
+    j = 0
+    while i < len()
