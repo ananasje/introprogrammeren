@@ -1,29 +1,11 @@
-def most_vowely_word(words: list[str]) -> str:
+def longest_word_length(s: str) -> int:
     """
-    >>> most_vowely_word(["appel", "banaan", "peer"])
-    'banaan'
-    >>> most_vowely_word(["auto", "idee", "boot"])
-    'idee'
-    >>> most_vowely_word(["kat", "hond"])
-    'hond'
-    >>> most_vowely_word([])
-    ''
+    >>> longest_word_length("ik hou van programmeren")
+    12
+    >>> longest_word_length("een grote appel")
+    5
+    >>> longest_word_length("python")
+    6
+    >>> longest_word_length("")
+    0
     """
-    
-    nieuwestr = ""
-    grootste = 0
-    klinker = "AEIOUaieou"
-    for word in words:
-        teller = 0
-        
-        for teken in word:
-            if teken in klinker:
-                teller += 1
-        
-        if teller >= grootste:
-            grootste = teller
-            nieuwestr = word
-            
-            
-    return nieuwestr
-        
