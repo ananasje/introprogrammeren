@@ -12,4 +12,5 @@ def remove_suffix(s: str, suffix: str) -> str:
     
     nieuwstr = ""
     start = len(s) - len(suffix)
-    for i in range(len(str), s)
+    for i in range(len(str), s):
+        if i ==
