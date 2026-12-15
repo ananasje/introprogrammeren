@@ -11,5 +11,8 @@ def zip_from_end(strs: list[str]) -> str:
     """
     grootste = 0
     
-    for word
-            
+    for woord in strs:
+        if len(woord) > grootste:
+            grootste = len(woord)
+    
+    while i < 
