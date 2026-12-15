@@ -1,27 +1,11 @@
-def remove_suffix(s: str, suffix: str) -> str:
+def select_matching_ends(words: list[str]) -> list[str]:
     """
-    >>> remove_suffix("walking", "ing")
-    'walk'
-    >>> remove_suffix("banana", "ban")
-    'banana'
-    >>> remove_suffix("hello", "hellokk")
-    ''
-    >>> remove_suffix("python", "")
-    'python'
+    >>> select_matching_ends(["anna", "appel", "radar", "kat"])
+    ['anna', 'radar']
+    >>> select_matching_ends(["a", "", "abc", "aba"])
+    ['a', 'aba']
+    >>> select_matching_ends(["Anna", "Bob", "aa"])
+    ['aa']
+    >>> select_matching_ends([])
+    []
     """
-    
-    nieuwstr = ""
-    heeftsuffix = True
-    start = len(s) - len(suffix)
-    if len(suffix) < len(s):
-        for i in range(len(suffix)):
-            if s[start + i] != suffix[i]:
-                heeftsuffix = False
-        if heeftsuffix == False:
-            return s
-    
-    for i in range(start):
-        if heeftsuffix == True:
-            nieuwstr += s[i]
-            
-    return nieuwstr
