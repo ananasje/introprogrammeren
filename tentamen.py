@@ -14,4 +14,6 @@ def count_even_digits(n: int) -> int:
     totaal = 0
     while n > 0:
         totaal = n % 10 
-        if totaal 
+        if totaal % 2 == 0:
+            teller += 1
+        
