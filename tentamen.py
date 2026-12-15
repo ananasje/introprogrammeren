@@ -13,4 +13,4 @@ def select_matching_ends(words: list[str]) -> list[str]:
     nieuwelst = []
     for word in words:
         for i in range(len(word)):
-            if i 
+            if i <
