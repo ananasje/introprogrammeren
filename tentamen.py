@@ -12,3 +12,4 @@ def count_until_limit(nums: list[int], limit: int) -> int:
     0
     """
     
+    while
