@@ -20,6 +20,6 @@ def count_until_limit(nums: list[int], limit: int) -> int:
         if totaal <= limit:
             teller += 1
         
-        i =+ 1
+        i + 1
     
     return teller
