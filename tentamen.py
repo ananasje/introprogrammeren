@@ -20,7 +20,7 @@ def most_vowely_word(words: list[str]) -> str:
             if teken in klinker:
                 teller += 1
         
-        if teller > grootste:
+        if teller >= grootste:
             grootste = teller
             nieuwestr += word
             
