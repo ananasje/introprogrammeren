@@ -19,6 +19,6 @@ def zip_from_end(strs: list[str]) -> str:
         
         for word in strs:
             if len(word) > grootste:
-            nieuwestr += word[-1-i]
+                nieuwestr += word[-1-i]
     
     return nieuwestr
