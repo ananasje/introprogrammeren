@@ -25,5 +25,5 @@ def select_mixed_case(words: list[str]) -> list[object]:
         else:
             hoofdteller += 1
         
-    return nieuwelst, hoofdteller
+    return [nieuwelst, hoofdteller
             
