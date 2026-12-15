@@ -1,24 +1,12 @@
-def sum_digits(n: int) -> int:
-    
+def count_even_digits(n: int) -> int:
     """
-    >>> sum_digits(1234)
-    10
-    >>> sum_digits(987)
-    24
-    >>> sum_digits(1005)
-    6
-    >>> sum_digits(0)
+    >>> count_even_digits(123456)
+    3
+    >>> count_even_digits(1357)
     0
+    >>> count_even_digits(2048)
+    4
+    >>> count_even_digits(0)
+    1
     """
-    totaal = 0
-    i = 0
-    teller = 0
-    
-    
-    
-    while n > 0:
-         totaal += n % 10 
-         n = n // 10
-    
-    return totaal
     
