@@ -9,5 +9,6 @@ def count_even_digits(n: int) -> int:
     >>> count_even_digits(0)
     1
     """
-    
-    for i % 
+    teller = 0
+    i = 0
+    while i < n
