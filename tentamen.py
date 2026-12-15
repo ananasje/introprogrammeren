@@ -10,4 +10,4 @@ def column_strings(strs: list[str]) -> list[str]:
     []
     """
     
-    nieuwestr =""
+    nieuwestr = ""
