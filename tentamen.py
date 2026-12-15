@@ -14,4 +14,5 @@ def alternate_case(s: str) -> str:
         if i % 2 == 0:
             nieuwestr += s[i].lower()
         else:
-            nieuwestr += s[i]
+            nieuwestr += s[i].upper()
+    return nieuwestr
