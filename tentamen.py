@@ -14,5 +14,5 @@ def digit_sum_steps(n: int) -> int:
     teller = 0
     totaal = 0
     while len(n) > 1:
-        totaal += n 
-        n = n
+        totaal += n % 10
+        n 
