@@ -10,7 +10,7 @@ def zip_from_end(strs: list[str]) -> str:
     ''
     """
     grootste = 0
-    nieuwestr = 
+    nieuwestr = ""
     for woord in strs:
         if len(woord) > grootste:
             grootste = len(woord)
