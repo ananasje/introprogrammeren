@@ -1,29 +1,13 @@
-def select_mixed_case(words: list[str]) -> list[object]:
+def zip_from_end(strs: list[str]) -> str:
     """
-    >>> select_mixed_case(["Hallo", "HELLO", "kat", "PyThOn"])
-    [['Hallo', 'PyThOn'], 2]
-    >>> select_mixed_case(["A1b", "123", ""])
-    [['A1b'], 2]
-    >>> select_mixed_case(["ABC", "abc"])
-    [[], 2]
-    >>> select_mixed_case([])
-    [[], 0]
+    >>> zip_from_end(["abc", "de", "f"])
+    'cefbda'
+    >>> zip_from_end(["abcd", "xy"])
+    'dycxba'
+    >>> zip_from_end(["", "abc", "x"])
+    'cxba'
+    >>> zip_from_end([])
+    ''
     """
-    hoofdteller = 0
     
-    nieuwelst = []
-    for word in words:
-        kteller = 0
-        gteller = 0
-        for teken in word:
-            if teken.isupper():
-                kteller += 1
-            elif teken.islower():
-                gteller += 1
-        if kteller >= 1 and gteller >=1:
-            nieuwelst.append(word)
-        else:
-            hoofdteller += 1
-        
-    return [nieuwelst, hoofdteller]
             
