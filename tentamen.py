@@ -1,8 +1,4 @@
-
-    i = 0
-    while i < len(strs):
-        
-        for word in sdef zip_strings(strs: list[str]) -> str:
+def zip_strings(strs: list[str]) -> str:
     """
     >>> zip_strings(["abc", "de", "f"])
     'adfbec'
@@ -13,7 +9,11 @@
     >>> zip_strings([])
     ''
     """
-    nieuwestr = ""trs:
+    nieuwestr = ""
+    i = 0
+    while i < len(strs):
+        
+        for word in strs:
             nieuwestr += word[i]
             
         i += 1
