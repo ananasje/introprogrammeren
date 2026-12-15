@@ -14,7 +14,7 @@ def select_matching_ends(words: list[str]) -> list[str]:
     heeftzelfde = False
     for word in words:
         for i in range(len(word)):
-            if s[i] == s[-1-i]:
+            if word[i] == s[-1-i]:
                 heeftzelfde = True
                 
         if heeftzelfde == True:
