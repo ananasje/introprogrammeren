@@ -19,7 +19,7 @@ def column_strings(strs: list[str]) -> list[str]:
     for i in range(grootste):
         for word in strs:
             if i < len(word):
-            nieuwestr += word[i]
+                nieuwestr += word[i]
             
         nieuwelst.append(nieuwestr)
         nieuwestr = ""
