@@ -13,7 +13,7 @@ def shortest_vowely_word(words: list[str]) -> str:
     """
     klinkers = "aeiouAEIOU"
     teller = 0
-    
+    kleinste =
     for word in words:
         for teken in word:
             if teken in klinkers:
