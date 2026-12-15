@@ -11,4 +11,4 @@ def longest_word_length(s: str) -> int:
     """
     
     for teken in s:
-        if teken 
+        if teken != " "
