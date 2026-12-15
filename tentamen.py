@@ -22,4 +22,10 @@ def column_strings(strs: list[str]) -> list[str]:
             nieuwestr += word[i]
             
         nieuwelst.append(nieuwestr)
+        nieuwestr = ""
+        
+    return nieuwelst
+    
+    
+    
     
