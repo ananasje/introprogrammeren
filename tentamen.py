@@ -11,5 +11,5 @@ def count_until_limit(nums: list[int], limit: int) -> int:
     >>> count_until_limit([], 10)
     0
     """
-    
-    while 
+    i = 0
+    while i < len(nums)
