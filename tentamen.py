@@ -18,7 +18,8 @@ def sum_digits(n: int) -> int:
         return 1
     
     while n > 0:
-         totaal += n 
+         totaal += n % 10 
+         
     
     return totaal
     
