@@ -19,3 +19,5 @@ def zip_from_end(strs: list[str]) -> str:
         nieuwelst += strs[i]
         for word in strs:
             nieuwestr += word[-1-i]
+    
+    return nieuwestr
