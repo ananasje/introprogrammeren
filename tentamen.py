@@ -11,4 +11,4 @@ def remove_suffix(s: str, suffix: str) -> str:
     """
     
     nieuwstr = ""
-    
+    for 
