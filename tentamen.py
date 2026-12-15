@@ -11,8 +11,10 @@ def select_matching_ends(words: list[str]) -> list[str]:
     """
     
     nieuwelst = []
-    heeftzelfde = True
+    heeftzelfde = False
     for word in words:
         for i in range(len(word)):
             if s[i] == s[-1-i]:
+                heeftzelfde = True
                 
+        heeftzelfde
