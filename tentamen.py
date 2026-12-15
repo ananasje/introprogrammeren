@@ -10,9 +10,12 @@ def count_digits(n: int) -> int:
     1
     """
     i = 0
-    tel
+    teller = 0
     while i < len(n):
-        
+        if n[i].isdigit():
+            teller += 1
+            
+    return teller
     
     
     
