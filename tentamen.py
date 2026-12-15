@@ -12,4 +12,6 @@ def remove_repeated_prefix(s: str, prefix: str) -> str:
     'kat'
     """
     
-    if len(p)
+    if len(prefix) > len(s):
+        return s
+    if 
