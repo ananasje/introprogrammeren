@@ -18,4 +18,4 @@ def zip_from_end(strs: list[str]) -> str:
     for i in range(grootste):
         nieuwelst += strs[i]
         for word in strs:
-            
+            nieuwestr += 
