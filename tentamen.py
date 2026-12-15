@@ -9,6 +9,7 @@ def count_digits(n: int) -> int:
     >>> count_digits(0)
     1
     """
+    
     i = 0
     teller = 0
     while i < len(n):
