@@ -15,3 +15,5 @@ def remove_repeated_prefix(s: str, prefix: str) -> str:
     if len(prefix) > len(s):
         return s
     grens = len(prefix)
+    
+    for i in range(len)
