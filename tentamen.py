@@ -17,6 +17,6 @@ def select_matching_ends(words: list[str]) -> list[str]:
         
         for i in range(len(word)):
             if word[0] == word[-1]:
-            nieuwelst.append(word)
+                nieuwelst.append(word)
     
     return nieuwelst
