@@ -12,4 +12,5 @@ def reverse_number(n: int) -> int:
     0
     """
     
-    while n 
+    while n > 0:
+        n 
