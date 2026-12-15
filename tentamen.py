@@ -12,6 +12,7 @@ def zip_strings(strs: list[str]) -> str:
     nieuwestr = ""
     i = 0
     while i < len(strs):
+        
         for word in strs:
             nieuwestr += word[i]
             
