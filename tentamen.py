@@ -9,3 +9,5 @@ def select_mixed_case(words: list[str]) -> list[object]:
     >>> select_mixed_case([])
     [[], 0]
     """
+    
+    teller = 0
