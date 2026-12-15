@@ -22,5 +22,5 @@ def shortest_vowely_word(words: list[str]) -> str:
         if teller >= 2:
             if nieuwestr == "" or len(word) < len(nieuwestr):
                 nieuwestr = word
-            teller = 0
+        teller = 0
     return nieuwestr
