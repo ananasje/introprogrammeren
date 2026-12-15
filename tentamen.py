@@ -12,7 +12,9 @@ def select_matching_ends(words: list[str]) -> list[str]:
     
     nieuwelst = []
     heeftzelfde = True
-    if words
+    if len(words) < 1:
+        return words
+        
     for word in words:
         if word[0] == word[-1]:
                 nieuwelst.append(word)
