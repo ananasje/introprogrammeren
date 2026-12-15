@@ -1,4 +1,5 @@
 def sum_digits(n: int) -> int:
+    
     """
     >>> sum_digits(1234)
     10
