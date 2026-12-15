@@ -1,19 +1,14 @@
-def reverse_number(n: int) -> int:
+def count_until_limit(nums: list[int], limit: int) -> int:
     """
-    >>> reverse_number(1234)
-    4321
-    >>> reverse_number(120)
-    21
-    >>> reverse_number(507)
-    705
-    >>> reverse_number(8)
-    8
-    >>> reverse_number(0)
+    >>> count_until_limit([3, 4, 5, 2], 10)
+    2
+    >>> count_until_limit([2, 3, 5], 10)
+    3
+    >>> count_until_limit([8, 1, 2], 5)
+    0
+    >>> count_until_limit([1, 2, 3, 4], 6)
+    3
+    >>> count_until_limit([], 10)
     0
     """
-    totaal = 0
-    while n > 0:
-        totaal = totaal * 10 + n % 10
-        n = n // 10
     
-    return totaal
