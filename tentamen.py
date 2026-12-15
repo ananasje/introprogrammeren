@@ -14,8 +14,7 @@ def sum_digits(n: int) -> int:
     i = 0
     teller = 0
     
-    if n == 0:
-        return 1
+    
     
     while n > 0:
          totaal += n % 10 
