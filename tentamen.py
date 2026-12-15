@@ -1,26 +1,11 @@
-def shortest_vowely_word(words: list[str]) -> str:
+def column_strings(strs: list[str]) -> list[str]:
     """
-    >>> shortest_vowely_word(["appel", "ei", "boom", "kat"])
-    'ei'
-    >>> shortest_vowely_word(["peer", "boot", "kaas"])
-    'peer'
-    >>> shortest_vowely_word(["kat", "hond", "fiets"])
-    'fiets'
-    >>> shortest_vowely_word(["kat", "hond"])
-    ''
-    >>> shortest_vowely_word([])
-    ''
+    >>> column_strings(["abc", "de", "f"])
+    ['adf', 'be', 'c']
+    >>> column_strings(["abcd", "xy"])
+    ['ax', 'by', 'c', 'd']
+    >>> column_strings(["", "ab", ""])
+    ['a', 'b']
+    >>> column_strings([])
+    []
     """
-    klinkers = "aeiouAEIOU"
-    teller = 0
-    nieuwestr = ""
-    for word in words:
-        for teken in word:
-            if teken in klinkers:
-                teller += 1
-                
-        if teller >= 2:
-            if nieuwestr == "" or len(word) < len(nieuwestr):
-                nieuwestr = word
-        teller = 0
-    return nieuwestr
