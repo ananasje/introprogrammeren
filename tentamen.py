@@ -15,7 +15,7 @@ def interleave_strings(a: str, b: str) -> str:
     nieuwestr = ""
     while i < len(a) and j < len(b):
             nieuwestr += a[i]
-            i =+ 1
+            i += 1
             nieuwestr += a[j]
             j += 1
     return nieuwestr
