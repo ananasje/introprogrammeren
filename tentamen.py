@@ -1,6 +1,6 @@
 def longest_word_length(s: str) -> int:
     """
-    >>> longest_word_length("ik hou van ")
+    >>> longest_word_length("ik hou van programm")
     12
     >>> longest_word_length("een grote appel")
     5
