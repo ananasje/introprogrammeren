@@ -20,4 +20,4 @@ def shortest_vowely_word(words: list[str]) -> str:
                 teller += 1
         if teller >= 2:
             if nieuwestr == "" or len(word) < len(nieuwestr):
-        nieuwestr = word
+                nieuwestr = word
