@@ -13,7 +13,7 @@ def count_until_limit(nums: list[int], limit: int) -> int:
     """
     i = 0
     totaal = 0
-    teller += 1
+    teller = 0
     while i > len(nums):
         totaal += nums[i]
         
