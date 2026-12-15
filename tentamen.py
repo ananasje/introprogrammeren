@@ -10,6 +10,13 @@ def sum_digits(n: int) -> int:
     0
     """
     
-    for i in 
+    i = 0
+    teller = 0
+    if n == 0:
+        return 1
     
+    while n > 0:
+        n = n + n // 10
+    
+    return n
     
