@@ -1,24 +1,15 @@
-def zip_from_end(strs: list[str]) -> str:
+def remove_repeated_prefix(s: str, prefix: str) -> str:
     """
-    >>> zip_from_end(["abc", "de", "f"])
-    'cefbda'
-    >>> zip_from_end(["abcd", "xy"])
-    'dycxba'
-    >>> zip_from_end(["", "abc", "x"])
-    'cxba'
-    >>> zip_from_end([])
+    >>> remove_repeated_prefix("hahaha!", "ha")
+    '!'
+    >>> remove_repeated_prefix("bananaban", "ban")
+    'anaban'
+    >>> remove_repeated_prefix("abcabcabc", "abc")
     ''
+    >>> remove_repeated_prefix("python", "")
+    'python'
+    >>> remove_repeated_prefix("kat", "hond")
+    'kat'
     """
-    grootste = 0
-    nieuwestr = ""
-    for woord in strs:
-        if len(woord) > grootste:
-            grootste = len(woord)
     
-    for i in range(grootste):
-        
-        for word in strs:
-            if i < len(word):
-                nieuwestr += word[-1-i]
     
-    return nieuwestr
