@@ -11,4 +11,4 @@ def column_strings(strs: list[str]) -> list[str]:
     """
     
     nieuwestr = ""
-    for i
+    for i in 
