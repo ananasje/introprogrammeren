@@ -20,9 +20,9 @@ def most_vowely_word(words: list[str]) -> str:
             if i in klinker:
                 teller += 1
         
-    if teller > grootste:
-        grootste = teller
-        nieuwestr += word
+        if teller > grootste:
+            grootste = teller
+            nieuwestr += word
             
             
     return nieuwestr
