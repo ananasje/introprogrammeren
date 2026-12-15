@@ -10,4 +10,4 @@ def alternate_case(s: str) -> str:
     ''
     """
     for i in range(len(s)):
-        if i
+        
