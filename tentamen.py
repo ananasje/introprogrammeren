@@ -19,8 +19,10 @@ def select_mixed_case(words: list[str]) -> list[object]:
                 kteller += 1
             elif teken.islower():
                 gteller += 1
-        if kteller >= 1 and gteller >1:
+        if kteller >= 1 and gteller >=1:
             nieuwelst.append(word)
+            kteller = 0
+            gteller = 0
         else:
             hoofdteller += 1
             
