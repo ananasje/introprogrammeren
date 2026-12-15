@@ -14,4 +14,5 @@ def select_matching_ends(words: list[str]) -> list[str]:
     
     for word in words:
         for i in range(len(word)):
-            if s[i] == s[-1-i]
+            if s[i] == s[-1-i]:
+                
