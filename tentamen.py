@@ -1,22 +1,11 @@
-def zip_strings(strs: list[str]) -> str:
+def remove_suffix(s: str, suffix: str) -> str:
     """
-    >>> zip_strings(["abc", "de", "f"])
-    'adfbec'
-    >>> zip_strings(["aa", "bb", "cc"])
-    'abcabc'
-    >>> zip_strings(["", "abc", "xy"])
-    'axbyc'
-    >>> zip_strings([])
+    >>> remove_suffix("walking", "ing")
+    'walk'
+    >>> remove_suffix("banana", "ban")
+    'banana'
+    >>> remove_suffix("hello", "hello")
     ''
+    >>> remove_suffix("python", "")
+    'python'
     """
-    nieuwestr = ""
-    grootste = 0
-    for word in strs:
-        if len(word) > grootste:
-            grootste = len(word)
-            
-    for i in range(grootste):
-        for word in strs:
-            if i < len(word):
-                nieuwestr += word[i]
-    return nieuwestr
