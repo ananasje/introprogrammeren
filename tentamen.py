@@ -4,7 +4,7 @@ def remove_suffix(s: str, suffix: str) -> str:
     'walk'
     >>> remove_suffix("banana", "ban")
     'banana'
-    >>> remove_suffix("hello", "hello")
+    >>> remove_suffix("hello", "hellokk")
     ''
     >>> remove_suffix("python", "")
     'python'
