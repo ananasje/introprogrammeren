@@ -10,7 +10,7 @@ def select_mixed_case(words: list[str]) -> list[object]:
     [[], 0]
     """
     
-    teller = 0
+    kteller = 0
     
     for word in words:
         for teken in words:
