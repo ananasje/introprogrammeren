@@ -18,6 +18,7 @@ def shortest_vowely_word(words: list[str]) -> str:
         for teken in word:
             if teken in klinkers:
                 teller += 1
+                
         if teller >= 2:
             if nieuwestr == "" or len(word) < len(nieuwestr):
                 nieuwestr = word
