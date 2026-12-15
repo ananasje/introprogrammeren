@@ -1,24 +1,17 @@
-def select_matching_ends(words: list[str]) -> list[str]:
+def shortest_vowely_word(words: list[str]) -> str:
     """
-    >>> select_matching_ends(["anna", "appel", "radar", "kat"])
-    ['anna', 'radar']
-    >>> select_matching_ends(["a", "", "abc", "aba"])
-    ['a', 'aba']
-    >>> select_matching_ends(["Anna", "Bob", "aa"])
-    ['aa']
-    >>> select_matching_ends([])
-    []
+    >>> shortest_vowely_word(["appel", "ei", "boom", "kat"])
+    'ei'
+    >>> shortest_vowely_word(["peer", "boot", "kaas"])
+    'peer'
+    >>> shortest_vowely_word(["kat", "hond", "fiets"])
+    'fiets'
+    >>> shortest_vowely_word(["kat", "hond"])
+    ''
+    >>> shortest_vowely_word([])
+    ''
     """
-    
-    nieuwelst = []
-    heeftzelfde = True
-    if len(words) < 1:
-        return words
-    
     
     for word in words:
-        if len(word) >=1:
-            if word[0] == word[-1]:
-                nieuwelst.append(word)
-    
-    return nieuwelst
+        for teken in word:
+            if teken in klinkers
