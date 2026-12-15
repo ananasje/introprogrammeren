@@ -9,3 +9,5 @@ def column_strings(strs: list[str]) -> list[str]:
     >>> column_strings([])
     []
     """
+    
+    nieuwestr =""
