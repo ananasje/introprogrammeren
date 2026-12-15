@@ -12,4 +12,4 @@ def digit_sum_steps(n: int) -> int:
     0
     """
     
-    while len(n)
+    while len(n) < 
