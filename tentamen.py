@@ -11,3 +11,5 @@ def select_mixed_case(words: list[str]) -> list[object]:
     """
     
     teller = 0
+    
+    for i in range()
