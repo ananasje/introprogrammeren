@@ -23,7 +23,6 @@ def most_vowely_word(words: list[str]) -> str:
         if teller >= grootste:
             grootste = teller
             nieuwestr = word
-            nieuwestr = ""
             
             
     return nieuwestr
