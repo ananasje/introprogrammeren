@@ -20,5 +20,5 @@ def column_strings(strs: list[str]) -> list[str]:
         for word in strs:
             if i < len(word)
             nieuwestr += word[i]
-            n
+            
     
