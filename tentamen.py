@@ -9,5 +9,5 @@ def zip_from_end(strs: list[str]) -> str:
     >>> zip_from_end([])
     ''
     """
-    
+    for 
             
