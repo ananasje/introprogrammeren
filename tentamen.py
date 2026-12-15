@@ -10,4 +10,4 @@ def interleave_strings(a: str, b: str) -> str:
     '1a2b3c'
     """
     
-    
+    for i in range()
