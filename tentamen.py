@@ -20,6 +20,6 @@ def select_matching_ends(words: list[str]) -> list[str]:
                 heeftzelfde = False
                 
         if heeftzelfde == True:
-            nieuwelt.append(word)
+            nieuwelst.append(word)
     
     return nieuwelst
