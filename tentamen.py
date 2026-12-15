@@ -13,4 +13,4 @@ def reverse_number(n: int) -> int:
     """
     totaal = 0
     while n > 0:
-        totaal = totaal  n % 10 
+        totaal = totaal * 10 + n % 10 
