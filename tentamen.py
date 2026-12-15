@@ -11,4 +11,4 @@ def select_matching_ends(words: list[str]) -> list[str]:
     """
     
     nieuwelst = []
-    
+    for 
