@@ -11,6 +11,6 @@ def reverse_number(n: int) -> int:
     >>> reverse_number(0)
     0
     """
-    
+    totaal = 0
     while n > 0:
         n 
