@@ -19,7 +19,7 @@ def select_matching_ends(words: list[str]) -> list[str]:
             if word[i] != word[-1-i]:
                 heeftzelfde = False
                 
-        if heeftzelfde == True:
+    if heeftzelfde == True:
             nieuwelt.append(word)
     
     return nieuwelst
