@@ -10,4 +10,5 @@ def remove_suffix(s: str, suffix: str) -> str:
     'python'
     """
     
-    nieuwstr = 
+    nieuwstr = ""
+    
