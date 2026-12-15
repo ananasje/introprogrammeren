@@ -9,6 +9,6 @@ def alternate_case(s: str) -> str:
     >>> alternate_case("")
     ''
     """
-    nieuwestr += 
+    nieuwestr = ""
     for i in range(len(s)):
         
