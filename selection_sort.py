@@ -28,5 +28,5 @@ def least_vowely_word(words: list[str]) -> str:
             kleinstestr = nieuwestr
         teller = 0
         nieuwestr = ""
-    return
+    return kleinstestr
             
