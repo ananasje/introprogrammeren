@@ -19,4 +19,4 @@ def matching_end_count(a: str, b: str) -> int:
         i += 1
         j += 1
         
-    return t
+    return teller
