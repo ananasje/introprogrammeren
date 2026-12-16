@@ -13,7 +13,7 @@ def matching_positions(a: str, b: str) -> list[int]:
     """
     i = 0
     j = 0
-    
+    nieuwlst = []
     while i < len(a) and j < len(b):
         if a[i] == b[j]:
             
