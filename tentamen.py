@@ -19,6 +19,6 @@ def largest_digit(n: int) -> int:
             grootste = getal
         n = n // 10
     
-    grootste 
+    return grootste 
                 
                 
