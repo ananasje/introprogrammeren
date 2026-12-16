@@ -9,4 +9,4 @@ def select_different_ends(strs: list[str]) -> list[object]:
     """
     nieuwestr =
     if len(strs) =< 0:
-        return 
+        return strs
