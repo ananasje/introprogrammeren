@@ -7,7 +7,7 @@ def select_different_ends(strs: list[str]) -> list[object]:
     >>> select_different_ends([""])
     [[''], 0]
     """
-    nieuwestr = ""
+    nieuwelst = []
     iszelfde = True
     for word in strs:
         for teken in word:
@@ -15,5 +15,5 @@ def select_different_ends(strs: list[str]) -> list[object]:
                 teller += 1
                 iszelfde = False
         if iszelfde == True:
-            nieuwestr
+            nieuwelst.append(word)
         
