@@ -22,5 +22,5 @@ def longest_equal_run(nums: list[int]) -> int:
             if teller > langsteteller:
                 langsteteller = teller
         if teller > langsteteller:
-                langsteteller = teller
+            langsteteller = teller
                 
