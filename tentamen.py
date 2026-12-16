@@ -12,7 +12,7 @@ def longest_increasing_run(nums: list[int]) -> int:
     0
     """
     
-    teller = 0
+    teller = 1
     langste = 0
     for i in range(len(nums)-1):
         if nums[i] < nums[i + 1]:
