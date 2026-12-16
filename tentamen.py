@@ -14,7 +14,8 @@ def most_uppercase_word(sentence: str) -> str:
     nieuwestr = ""
     for teken in sentence:
         if teken != " ":
-            nnieuwestr
+            nieuwestr += teken
             if teken.isupper():
                 teller += 1
                 
+        else
