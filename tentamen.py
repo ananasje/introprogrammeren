@@ -12,6 +12,7 @@ def most_digit_word(sentence: str) -> str:
     ''
     """
     nieuwestr = ""
+    grootstestr = ""
     teller = 0
     grootsteteller = 0
     for teken in sentence:
