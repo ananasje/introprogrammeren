@@ -11,7 +11,7 @@ def collect_ends(words: list[str]) -> str:
     >>> collect_ends([])
     ''
     """
-    
+    nieuwestr =""
     for i 
                 
                 
