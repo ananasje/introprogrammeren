@@ -14,8 +14,7 @@ def longest_increasing_run(nums: list[int]) -> int:
     
     teller = 0
     langste = 0
-    for num in nums:
-        
+    for i in range(nums)
                 
                 
                 
