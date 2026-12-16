@@ -14,7 +14,7 @@ def longest_equal_run(nums: list[int]) -> int:
     0
     """
     teller = 1
-    langsteteller = 1
+    langsteteller = 0
     if len(nums) <= 0:
         return 0
     for i in range(len(nums)-1):
