@@ -28,7 +28,7 @@ def most_digit_word(sentence: str) -> str:
                 grootsteteller = teller
                 grootstestr = nieuwestr
             teller = 0
-                nieuwestr = 0
+                nieuwestr = ""
                 
             
                 
