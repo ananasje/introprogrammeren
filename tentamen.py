@@ -9,6 +9,7 @@ def most_uppercase_word(sentence: str) -> str:
     >>> most_uppercase_word("")
     ''
     """
+    grootste = 0
     teller = 0
     nieuwestr += 
     for teken in sentence:
