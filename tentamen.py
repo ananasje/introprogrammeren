@@ -11,7 +11,7 @@ def most_digit_word(sentence: str) -> str:
     >>> most_digit_word("")
     ''
     """
-    nummer
+    nieuwestr = ""
     for teken in sentence:
         if teken != " ":
             if teken.isdigit()
