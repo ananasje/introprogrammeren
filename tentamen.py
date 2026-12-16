@@ -11,15 +11,11 @@ def matching_positions(a: str, b: str) -> list[int]:
     >>> matching_positions("", "abc")
     []
     """
-    grens = 0
-    if len(a) < len(b):
-        grens = len(a)
-        
-    if len(a) > len(b):
-        grens = len(b)     
+    i = 0
+    j = 0
     
     while i < len(a) and j < len(b):
-        if a[i]
+        if a[i] =
         
                 
                 
