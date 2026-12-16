@@ -14,6 +14,6 @@ def longest_equal_run(nums: list[int]) -> int:
     0
     """
     
-    for i in range   
+    for i in range(le)
                 
                 
