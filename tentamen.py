@@ -7,6 +7,7 @@ def select_different_ends(strs: list[str]) -> list[object]:
     >>> select_different_ends([""])
     [[''], 0]
     """
+    teller = 0
     nieuwelst = []
     iszelfde = True
     for word in strs:
