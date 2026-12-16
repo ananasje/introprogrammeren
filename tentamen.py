@@ -6,7 +6,7 @@ def most_digit_word(sentence: str) -> str:
     'c3'
     >>> most_digit_word("  test  42a   ")
     '42a'
-    >>> most_digit_word("kat hond")
+    >>> most_digit_word("hond           ")
     'hond'
     >>> most_digit_word("")
     ''
