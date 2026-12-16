@@ -25,7 +25,7 @@ def most_digit_word(sentence: str) -> str:
         
         elif teken == " ":
             if teller >= grootsteteller:
-                if len(nieuwestr)
+                if len(nieuwestr) 
                 grootsteteller = teller
                 grootstestr = nieuwestr
             nieuwestr = ""
