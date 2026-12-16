@@ -9,3 +9,4 @@ def matching_end_count(a: str, b: str) -> int:
     >>> matching_end_count("", "abc")
     0
     """
+    
