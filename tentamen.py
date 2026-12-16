@@ -11,6 +11,7 @@ def remove_repeated_suffix(s: str, suffix: str) -> str:
     >>> remove_repeated_suffix("kat", "hond")
     'kat'
     """
+    nieuwestr =
     
     if len(suffix) > len(s):
         return s
