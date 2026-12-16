@@ -12,4 +12,4 @@ def matching_end_count(a: str, b: str) -> int:
     i = 0
     j = 0
     
-    for i < len(a) 
+    for i < len(a) and j < len(b)
