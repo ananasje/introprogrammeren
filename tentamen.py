@@ -24,6 +24,8 @@ def word_lengths(sentence: str) -> list[int]:
             if teller > 0:
                 nieuwlst.append(teller)
             teller = 0
+    if teller > 0:
+        nieuwlst.append(teller)
         
             
     return nieuwlst
