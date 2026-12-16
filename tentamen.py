@@ -13,7 +13,7 @@ def largest_digit(n: int) -> int:
     """
     getal = 0
     while n > 0:
-        getal = n
+        getal = n % 10
         n = n // 10
                 
                 
