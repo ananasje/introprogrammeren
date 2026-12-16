@@ -12,11 +12,12 @@ def word_lengths(sentence: str) -> list[int]:
     []
     """
     teller = 0
-    nieuwlsts
+    nieuwlst = []
     for teken in sentence:
         if teken != " ":
             teller += 1
-        else
+        else:
+            nieuwlst.append()
                 
                 
                 
