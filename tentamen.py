@@ -17,7 +17,7 @@ def matching_positions(a: str, b: str) -> list[int]:
     
     while i < len(a) and j < len(b):
         if a[i] == b[j]:
-            nieuwlst.append
+            nieuwlst.append(i)
         i += 1
         j += 1
         
