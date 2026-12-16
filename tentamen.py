@@ -7,4 +7,4 @@ def select_different_ends(strs: list[str]) -> list[object]:
     >>> select_different_ends([""])
     [[''], 0]
     """
-    
+    if len
