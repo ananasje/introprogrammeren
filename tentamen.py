@@ -16,7 +16,7 @@ def remove_repeated_suffix(s: str, suffix: str) -> str:
         return s
     grens = (len(s) - len(suffix))
     heeftsuffix = True
-    for i in range (grens, s):
+    for i in range (grens,len(s)):
         if s[i] != suffix[i]:
             return False
     if heeftsuffix == True:
