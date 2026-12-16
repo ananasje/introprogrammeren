@@ -1,41 +1,18 @@
-def most_digit_word(sentence: str) -> str:
+def longest_increasing_run(nums: list[int]) -> int:
     """
-    >>> most_digit_word("abc a12 b123")
-    'b123'
-    >>> most_digit_word("a1 b2 c3")
-    'c3'
-    >>> most_digit_word("  test  42a   ")
-    '42a'
-    >>> most_digit_word("hond           ")
-    'hond'
-    >>> most_digit_word("")
-    ''
+    >>> longest_increasing_run([1, 3, 5, 2, 4])
+    3
+    >>> longest_increasing_run([5, 4, 3, 2])
+    1
+    >>> longest_increasing_run([1, 1, 2, 3, 4])
+    4
+    >>> longest_increasing_run([7])
+    1
+    >>> longest_increasing_run([])
+    0
     """
-    nieuwestr = ""
-    grootstestr = ""
-    teller = 0
-    grootsteteller = 0
-    for teken in sentence:
-        if teken != " ":
-            if teken.isdigit(): 
-                teller += 1
-                nieuwestr += teken
-            else:
-                nieuwestr += teken
-        
-        elif teken == " ":
-            if teller >= grootsteteller and len(nieuwestr) >= 1:
-                grootsteteller = teller
-                grootstestr = nieuwestr
-            nieuwestr = ""
-            teller = 0
-            
-    if teller >= grootsteteller and len(nieuwestr) >= 1:
-        grootsteteller = teller
-        grootstestr = nieuwestr       
-                
-            
-    return grootstestr 
+    
+    tell
                 
                 
                 
