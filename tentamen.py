@@ -13,7 +13,8 @@ def longest_equal_run(nums: list[int]) -> int:
     >>> longest_equal_run([])
     0
     """
-    
+    teller = 0
+    langsteteller = 0
     for i in range(len(nums)):
         if nums[i] == nums[i +1]
                 
