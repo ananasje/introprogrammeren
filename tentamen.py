@@ -6,7 +6,7 @@ def most_digit_word(sentence: str) -> str:
     'c3'
     >>> most_digit_word("  test  42a   ")
     '42a'
-    >>> most_digit_word("hond             ")
+    >>> most_digit_word("kat hond")
     'hond'
     >>> most_digit_word("")
     ''
@@ -20,7 +20,7 @@ def most_digit_word(sentence: str) -> str:
             if teken.isdigit(): 
                 teller += 1
                 nieuwestr += teken
-            if teken == " ":
+            else:
                 nieuwestr += teken
         
         else:
@@ -30,7 +30,7 @@ def most_digit_word(sentence: str) -> str:
             nieuwestr = ""
             teller = 0
             
-    if teller >= grootsteteller:
+    if teller > grootsteteller:
         grootsteteller = teller
         grootstestr = nieuwestr       
                 
