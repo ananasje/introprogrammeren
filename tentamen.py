@@ -17,3 +17,4 @@ def matching_end_count(a: str, b: str) -> int:
         if a[-1 -i] == b[-1 -j]:
             teller += 1
         i+= 1
+        
