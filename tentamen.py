@@ -24,3 +24,5 @@ def remove_repeated_suffix(s: str, suffix: str) -> str:
     if heeftsuffix == True:
         for i in range(len(s),grens):
             nieuwestr += s[i]
+    
+    return nieuwestr
