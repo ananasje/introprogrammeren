@@ -10,4 +10,6 @@ def most_uppercase_word(sentence: str) -> str:
     ''
     """
     
+    for teken in sentence:
+        if teken 
                 
