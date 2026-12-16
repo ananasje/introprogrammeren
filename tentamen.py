@@ -20,7 +20,7 @@ def word_lengths(sentence: str) -> list[int]:
             nieuwlst.append(teller)
             teller = 0
     nieuwlst.append(teller)
-            teller = 0
+            
     return nieuwlst
                 
                 
