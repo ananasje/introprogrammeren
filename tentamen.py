@@ -1,27 +1,19 @@
-def matching_positions(a: str, b: str) -> list[int]:
+def word_lengths(sentence: str) -> list[int]:
     """
-    >>> matching_positions("abcde", "axc")
-    [0, 2]
-    >>> matching_positions("kat", "kater")
-    [0, 1, 2]
-    >>> matching_positions("abc", "xyz")
+    >>> word_lengths("ik leer python")
+    [2, 4, 6]
+    >>> word_lengths("  hallo   wereld  ")
+    [5, 6]
+    >>> word_lengths("kat")
+    [3]
+    >>> word_lengths("   ")
     []
-    >>> matching_positions("aaa", "aaa")
-    [0, 1, 2]
-    >>> matching_positions("", "abc")
+    >>> word_lengths("")
     []
     """
-    i = 0
-    j = 0
-    nieuwlst = []
     
-    while i < len(a) and j < len(b):
-        if a[i] == b[j]:
-            nieuwlst.append(i)
-        i += 1
-        j += 1
-        
-    return nieuwlst
+    for teken in sentence:
+        if teken 
                 
                 
                 
