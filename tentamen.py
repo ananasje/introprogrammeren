@@ -8,5 +8,4 @@ def select_different_ends(strs: list[str]) -> list[object]:
     [[''], 0]
     """
     
-    if len(strs) <= 0:
-        return strs
+    
