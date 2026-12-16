@@ -35,7 +35,7 @@ def most_digit_word(sentence: str) -> str:
         grootstestr = nieuwestr       
                 
             
-    return nieuwestr 
+    return groo 
                 
                 
                 
