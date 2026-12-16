@@ -11,6 +11,7 @@ def largest_digit(n: int) -> int:
     >>> largest_digit(0)
     0
     """
-    while n > 0
+    while n > 0:
+        n =
                 
                 
