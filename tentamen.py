@@ -1,4 +1,5 @@
 def select_different_ends(strs: list[str]) -> list[object]:
     """
-    >>> select_different_ends(["anna", "kat", "", "A"]")
+    >>> select_different_ends(["anna", "kat", "", "A"])
+    '
     """
