@@ -1,32 +1,11 @@
-def most_uppercase_word(sentence: str) -> str:
+def matching_end_count(a: str, b: str) -> int:
     """
-    >>> most_uppercase_word("aBC dEf GH")
-    'aBC'
-    >>> most_uppercase_word("abc XYZ xY")
-    'XYZ'
-    >>> most_uppercase_word("  a  b   ")
-    'a'
-    >>> most_uppercase_word("")
-    ''
+    >>> matching_end_count("abc", "axc")
+    2
+    >>> matching_end_count("kat", "bat")
+    2
+    >>> matching_end_count("abcde", "xce")
+    1
+    >>> matching_end_count("", "abc")
+    0
     """
-    grootste = -1
-    teller = 0
-    nieuwestr = ""
-    grootstestr = ""
-    for teken in sentence:
-        if teken != " ":
-            nieuwestr += teken
-            if teken.isupper():
-                teller += 1
-                
-        elif teken == " ":
-            if teller > grootste and len(nieuwestr) > 0:
-                grootste = teller
-                grootstestr = nieuwestr
-            nieuwestr = ""
-            teller = 0
-            
-    if teller > grootste and len(nieuwestr) > 0:
-        grootste = teller
-        grootstestr = nieuwestr
-    return grootstestr
