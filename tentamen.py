@@ -10,4 +10,4 @@ def select_different_ends(strs: list[str]) -> list[object]:
     
     for word in strs:
         for teken in word:
-            if teken[0] = teken
+            if teken[0] = teken[-1]
