@@ -15,7 +15,10 @@ def matching_positions(a: str, b: str) -> list[int]:
     if len(a) < len(b):
         grens = len(a)
         
-            
+    if len(a) > len(b):
+        grens = len(b)     
+    
+    
                 
                 
                 
