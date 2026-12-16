@@ -13,7 +13,7 @@ def word_lengths(sentence: str) -> list[int]:
     """
     teller = 0
     nieuwlst = []
-    if 
+    if len(sentence)
     for teken in sentence:
         if teken != " ":
             teller += 1
