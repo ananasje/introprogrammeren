@@ -13,6 +13,7 @@ def word_lengths(sentence: str) -> list[int]:
     """
     teller = 0
     nieuwlst = []
+    
     if len(sentence) < 0:
         return nieuwlst
         
