@@ -16,4 +16,6 @@ def select_different_ends(strs: list[str]) -> list[object]:
                 iszelfde = False
         if iszelfde == True:
             nieuwelst.append(word)
+    
+    return nieuwelst, teller
         
