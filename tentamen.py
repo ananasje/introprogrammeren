@@ -1,22 +1,15 @@
-def matching_end_count(a: str, b: str) -> int:
+def remove_repeated_suffix(s: str, suffix: str) -> str:
     """
-    >>> matching_end_count("abc", "axc")
-    2
-    >>> matching_end_count("kat", "bat")
-    2
-    >>> matching_end_count("abcde", "xce")
-    1
-    >>> matching_end_count("", "abc")
-    0
+    >>> remove_repeated_suffix("test!!", "!")
+    'test'
+    >>> remove_repeated_suffix("abcabc", "abc")
+    ''
+    >>> remove_repeated_suffix("banana", "na")
+    'ba'
+    >>> remove_repeated_suffix("python", "")
+    'python'
+    >>> remove_repeated_suffix("kat", "hond")
+    'kat'
     """
-    i = 0
-    j = 0
-    teller = 0
     
-    while i < len(a) and j < len(b):
-        if a[-1 -i] == b[-1 -j]:
-            teller += 1
-        i += 1
-        j += 1
-        
-    return teller
+    
