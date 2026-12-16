@@ -1,24 +1,17 @@
-def largest_digit(n: int) -> int:
+def collect_ends(words: list[str]) -> str:
     """
-    >>> largest_digit(5273)
-    7
-    >>> largest_digit(9871)
-    9
-    >>> largest_digit(333)
-    3
-    >>> largest_digit(8)
-    8
-    >>> largest_digit(0)
-    0
+    >>> collect_ends(["kat", "boom", "vis"])
+    'kbvtms'
+    >>> collect_ends(["abc", "", "de"])
+    'adce'
+    >>> collect_ends(["a", "b"])
+    'abab'
+    >>> collect_ends([""])
+    ''
+    >>> collect_ends([])
+    ''
     """
-    getal = 0
-    grootste = 0
-    while n > 0:
-        getal = n % 10
-        if getal > grootste:
-            grootste = getal
-        n = n // 10
     
-    return grootste 
+    for i 
                 
                 
