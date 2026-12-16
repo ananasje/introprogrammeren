@@ -20,7 +20,7 @@ def most_uppercase_word(sentence: str) -> str:
                 teller += 1
                 
         elif teken == " ":
-            
+            if teller > grootste and len(nieuwestr) > 0:
                 grootste = teller
                 grootstestr = nieuwestr
             nieuwestr = ""
