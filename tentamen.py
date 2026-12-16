@@ -12,4 +12,4 @@ def most_digit_word(sentence: str) -> str:
     ''
     """
     
-    for 
+    for teken in sen
