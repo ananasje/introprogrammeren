@@ -14,6 +14,6 @@ def select_different_ends(strs: list[str]) -> list[object]:
             if teken[0] != teken[-1]:
                 teller += 1
                 iszelfde =  False
-            else:
-                nieuwestr += teken
+        if iszelfde == True:
+            
         
