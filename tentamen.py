@@ -11,7 +11,7 @@ def matching_positions(a: str, b: str) -> list[int]:
     >>> matching_positions("", "abc")
     []
     """
-    for 
+    if len(a)
                 
                 
                 
