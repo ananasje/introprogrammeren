@@ -15,6 +15,7 @@ def word_lengths(sentence: str) -> list[int]:
     for teken in sentence:
         if teken != " ":
             teller += 1
+            
                 
                 
                 
