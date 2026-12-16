@@ -12,9 +12,9 @@ def collect_ends(words: list[str]) -> str:
     ''
     """
     nieuwestr = ""
-    for word in words:
-        for i in range (len(word)):
-            nieuwestr += word[0]
+    
+    for i in range (len(word)):
+        nieuwestr += word[0]
     
     return nieuwestr
                 
