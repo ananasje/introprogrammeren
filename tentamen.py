@@ -1,34 +1,16 @@
-def word_lengths(sentence: str) -> list[int]:
+def largest_digit(n: int) -> int:
     """
-    >>> word_lengths("ik leer python")
-    [2, 4, 6]
-    >>> word_lengths("  hallo   wereld  ")
-    [5, 6]
-    >>> word_lengths("kat")
-    [3]
-    >>> word_lengths("   ")
-    []
-    >>> word_lengths("")
-    []
+    >>> largest_digit(5273)
+    7
+    >>> largest_digit(9871)
+    9
+    >>> largest_digit(333)
+    3
+    >>> largest_digit(8)
+    8
+    >>> largest_digit(0)
+    0
     """
-    teller = 0
-    nieuwlst = []
-    
-    if len(sentence) <= 0:
-        return nieuwlst
-        
-    for teken in sentence:
-        if teken != " ":
-            teller += 1
-        else:
-            if teller > 0:
-                nieuwlst.append(teller)
-            teller = 0
-    if teller > 0:
-        nieuwlst.append(teller)
-        
-            
-    return nieuwlst
-                
+    while n > 0
                 
                 
