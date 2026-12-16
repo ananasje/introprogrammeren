@@ -15,7 +15,7 @@ def largest_digit(n: int) -> int:
     grootste = 0
     while n > 0:
         getal = n % 10
-        if getal > get
+        if getal > grootste
         n = n // 10
                 
                 
