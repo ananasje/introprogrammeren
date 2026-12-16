@@ -20,7 +20,7 @@ def most_digit_word(sentence: str) -> str:
             if teken.isdigit(): 
                 teller += 1
                 nieuwestr += teken
-            else:
+            if teken = " ":
                 nieuwestr += teken
         
         else:
