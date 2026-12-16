@@ -17,10 +17,10 @@ def word_lengths(sentence: str) -> list[int]:
         if teken != " ":
             teller += 1
         else:
+            if teller > 0:
             nieuwlst.append(teller)
             teller = 0
-        if teller 
-        nieuwlst.append(teller)
+        
             
     return nieuwlst
                 
