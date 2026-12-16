@@ -1,28 +1,19 @@
-def collect_ends(words: list[str]) -> str:
+def longest_equal_run(nums: list[int]) -> int:
     """
-    >>> collect_ends(["kat", "boom", "vis"])
-    'kbvtms'
-    >>> collect_ends(["abc", "", "de"])
-    'adce'
-    >>> collect_ends(["a", "b"])
-    'abab'
-    >>> collect_ends([""])
-    ''
-    >>> collect_ends([])
-    ''
+    >>> longest_equal_run([1, 1, 2, 2, 2, 3])
+    3
+    >>> longest_equal_run([4, 4, 4, 2, 2])
+    3
+    >>> longest_equal_run([1, 2, 3])
+    1
+    >>> longest_equal_run([7, 7, 7])
+    3
+    >>> longest_equal_run([8])
+    1
+    >>> longest_equal_run([])
+    0
     """
-    nieuwestr = ""
-    grootste = 0
     
-            
-    for word in words:
-        if len(word) > 0:
-            nieuwestr += word[0]
-    for word in words:
-        if len(word) > 0:
-            nieuwestr += word[-1]
-            
     
-    return nieuwestr
                 
                 
