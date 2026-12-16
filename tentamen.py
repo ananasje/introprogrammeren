@@ -9,7 +9,7 @@ def select_different_ends(strs: list[str]) -> list[object]:
     """
     teller = 0
     nieuwelst = []
-    iszelfde = True
+    iszelfde = False
     for word in strs:
         for teken in word:
             if teken[0] != teken[-1]:
