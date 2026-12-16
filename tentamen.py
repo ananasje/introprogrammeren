@@ -11,7 +11,9 @@ def matching_positions(a: str, b: str) -> list[int]:
     >>> matching_positions("", "abc")
     []
     """
-    if len(a) > len(b)
+    
+    if len(a) < len(b):
+        grens = 
                 
                 
                 
