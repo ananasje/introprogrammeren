@@ -14,7 +14,7 @@ def collect_ends(words: list[str]) -> str:
     nieuwestr = ""
     
     for i in range (len(words)):
-        nieuwestr += word[0]
+        nieuwestr += words[0]
     
     return nieuwestr
                 
