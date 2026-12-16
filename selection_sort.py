@@ -23,5 +23,5 @@ def least_vowely_word(words: list[str]) -> str:
         if momenteelkleinste == -1 or teller <= momenteelkleinste:
             momenteelkleinste = teller
         teller = 0
-    return 
+    return word
             
