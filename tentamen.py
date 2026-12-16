@@ -1,20 +1,15 @@
-def remove_repeated_prefix(s: str, prefix: str) -> str:
+def most_digit_word(sentence: str) -> str:
     """
-    >>> remove_repeated_prefix("hahaha!", "ha")
-    '!'
-    >>> remove_repeated_prefix("bananaban", "ban")
-    'anaban'
-    >>> remove_repeated_prefix("abcabcabc", "abc")
+    >>> most_digit_word("abc a12 b123")
+    'b123'
+    >>> most_digit_word("a1 b2 c3")
+    'c3'
+    >>> most_digit_word("  test  42a   ")
+    '42a'
+    >>> most_digit_word("kat hond")
+    'hond'
+    >>> most_digit_word("")
     ''
-    >>> remove_repeated_prefix("python", "")
-    'python'
-    >>> remove_repeated_prefix("kat", "hond")
-    'kat'
     """
     
-    if len(prefix) > len(s):
-        return s
-    grens = len(prefix)
-    heeftprefix = True
-    for i in range(len(s)):
-        if s[i] 
+    for 
