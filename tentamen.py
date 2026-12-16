@@ -8,4 +8,6 @@ def select_different_ends(strs: list[str]) -> list[object]:
     [[''], 0]
     """
     
-    for i
+    for word in strs:
+        for teken in word:
+            if teken[0] = teken
