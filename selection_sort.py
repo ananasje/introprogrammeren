@@ -18,4 +18,4 @@ def least_vowely_word(words: list[str]) -> str:
     klinkers = "aeiouAIEOU"
     for word in words:
         for teken in words:
-            if teken in kle
+            if teken in klinkers
