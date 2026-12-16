@@ -14,7 +14,7 @@ def select_different_ends(strs: list[str]) -> list[object]:
         for teken in word:
             if teken[0] != teken[-1]:
                 teller += 1
-                iszelfde = False
+                iszelfde = True
                 
         if iszelfde == True:
             nieuwelst.append(word)
