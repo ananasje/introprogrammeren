@@ -23,7 +23,7 @@ def longest_increasing_run(nums: list[int]) -> int:
         else:
             if teller > langste:
                 langste = teller
-            teller = 1
+            teller = 0
     return teller
                 
                 
