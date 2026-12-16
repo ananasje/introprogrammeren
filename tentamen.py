@@ -14,7 +14,7 @@ def collect_ends(words: list[str]) -> str:
     nieuwestr = ""
     grootste = 0
     for word in words:
-        
+        if word > grootste
     for i in range (len(words)):
         for word in words:
             nieuwestr += word[0]
