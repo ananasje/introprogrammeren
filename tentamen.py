@@ -15,3 +15,4 @@ def select_different_ends(strs: list[str]) -> list[object]:
                 teller += 1
             else:
                 nieuwestr += teken
+        
