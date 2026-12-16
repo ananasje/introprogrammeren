@@ -20,7 +20,7 @@ def collect_ends(words: list[str]) -> str:
     for i in range (grootste):
         for word in words:
             nieuwestr += word[0]
-             nieuwestr += word[-1]
+            nieuwestr += word[-1]
             
     
     return nieuwestr
