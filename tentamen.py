@@ -12,7 +12,9 @@ def longest_increasing_run(nums: list[int]) -> int:
     0
     """
     
-    tell
+    teller = 0
+    langste = 0
+    
                 
                 
                 
