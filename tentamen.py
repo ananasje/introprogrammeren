@@ -18,4 +18,4 @@ def most_uppercase_word(sentence: str) -> str:
             if teken.isupper():
                 teller += 1
                 
-        else
+        elif 
