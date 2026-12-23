@@ -9,7 +9,7 @@ def select_words(words: list[str]) -> list[str]:
     >>> select_words([])
     []
     """
-    
+    h
     for word in words:
         for teken in words:
             if teken 
