@@ -10,5 +10,7 @@ def select_words(words: list[str]) -> list[str]:
     []
     """
     
-    
+    for word in words:
+        for teken in words:
+            a
         
