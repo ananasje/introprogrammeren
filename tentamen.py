@@ -17,7 +17,7 @@ def vowel_only(words: list[str]) -> list[str]:
     for word in words:
         geldig = True
         for teken in word:
-            elif len(word) <= 1:
+            if len(word) <= 1:
                 geldig = False
                 
             if teken not in klinkers:
