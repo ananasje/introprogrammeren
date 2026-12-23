@@ -12,5 +12,5 @@ def select_words(words: list[str]) -> list[str]:
     nieuwelst = []
     for word in words:
         for teken in words:
-            if teken.isupper 
+            if teken.islow
         
