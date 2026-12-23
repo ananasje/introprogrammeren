@@ -16,5 +16,6 @@ def vowel_only(words: list[str]) -> list[str]:
     for word in words:
         if word in klinkers:
             nieuwelst.append(word)
+            
     return nieuwelst
         
