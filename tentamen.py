@@ -1,31 +1,14 @@
-def vowel_only(words: list[str]) -> list[str]:
+def select_words(words: list[str]) -> list[str]:
     """
-    >>> vowel_only(["aap", "oei", "kat", "ui"])
-    ['oei', 'ui']
-    >>> vowel_only(["aba", "ae", "eee"])
-    ['ae', 'eee']
-    >>> vowel_only(["", "a", "b", ""])
-    ['a']
-    >>> vowel_only(["abc", "xyz"])
+    >>> select_words(["abc1", "Abc1", "ab12", "kat"])
+    ['abc1']
+    >>> select_words(["1", "a2b", "3A", ""])
+    ['1', 'a2b']
+    >>> select_words(["abc", "12", "ABC1"])
     []
-    >>> vowel_only([])
+    >>> select_words([])
     []
     """
-    nieuwelst = []
-    klinkers = "aeiouAEIOU"
     
-    for word in words:
-        geldig = True
-        if len(word) == 0:
-            geldig = False
-        for teken in word:
-            
-                
-            if teken not in klinkers:
-                geldig = False
-            
-        if geldig == True:
-            nieuwelst.append(word)
-            
-    return nieuwelst
+    
         
