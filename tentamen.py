@@ -13,6 +13,7 @@ def vowel_only(words: list[str]) -> list[str]:
     """
     nieuwelst = []
     klinkers = "aeiouAEIOU"
+    geldig = False
     for word in words:
         for teken in word:
             if teken not in klinkers:
