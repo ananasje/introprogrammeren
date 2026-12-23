@@ -1,23 +1,14 @@
-def select_different_ends(strs: list[str]) -> list[object]:
+def vowel_only(words: list[str]) -> list[str]:
     """
-    >>> select_different_ends(["anna", "kat", "", "A"])
-    [['kat'], 3]
-    >>> select_different_ends(["bluB", "d", "", "aa"])
-    [['bluB'], 3]
-    >>> select_different_ends([""])
-    [[''], 0]
+    >>> vowel_only(["aap", "oei", "kat", "ui"])
+    ['oei', 'ui']
+    >>> vowel_only(["aba", "ae", "eee"])
+    ['ae', 'eee']
+    >>> vowel_only(["", "a", "b", ""])
+    ['a']
+    >>> vowel_only(["abc", "xyz"])
+    []
+    >>> vowel_only([])
+    []
     """
-    teller = 0
-    nieuwelst = []
-    iszelfde = False
-    for word in strs:
-        for teken in word:
-            if teken[0] != teken[-1]:
-                teller += 1
-                iszelfde = True
-                
-        if iszelfde == True:
-            nieuwelst.append(word)
-    
-    return [nieuwelst, teller]
         
