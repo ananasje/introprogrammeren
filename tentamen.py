@@ -19,7 +19,8 @@ def vowel_only(words: list[str]) -> list[str]:
         for teken in word:
             if teken not in klinkers:
                 geldig = False
-            elif len(word) >= 1
+            elif len(word) >= 1:
+                
         if geldig == True:
             nieuwelst.append(word)
             
